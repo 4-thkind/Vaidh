@@ -6,6 +6,8 @@ A lawyer opens two documents about the same invoice. One says INR 80,000 was rec
 
 Built for the **Applied AI Developer Assignment, Exploration Lab, IIT Kanpur**. The application runs on CPU with **Streamlit, MiniLM, ONNX Runtime, NumPy and PyMuPDF**. The public library contains **244 records and exactly 1,000,000 words**. Two components are trained locally, a passage relevance scorer and a contextual meeting-role classifier.
 
+**Live app:** [vaidh-utkarsh.streamlit.app](https://vaidh-utkarsh.streamlit.app/)
+
 ## 1. The problem
 
 Both fictional clients use invoice INV-2026-017. Within Client A, two copies of the reply give different dates. An invoice date appears in the petition, but its receipt date is missing. A public judgment discusses payment law without establishing anything about this private transfer.
