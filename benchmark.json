@@ -1,0 +1,20 @@
+[
+ {
+  "vector_cache": false,
+  "requests": 30,
+  "mean_ms": 5.029356666667202,
+  "median_ms": 4.917650000152207,
+  "max_sample_RSS_MiB": 226.46484375,
+  "Recall5": 0.55,
+  "CPU": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+ },
+ {
+  "vector_cache": true,
+  "requests": 30,
+  "mean_ms": 2.945750000011079,
+  "median_ms": 2.970649999952002,
+  "max_sample_RSS_MiB": 226.48828125,
+  "Recall5": 0.55,
+  "CPU": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+ }
+]

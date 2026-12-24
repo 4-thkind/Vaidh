@@ -1,0 +1,8203 @@
+[
+ {
+  "query": {
+   "query_id": "Q01",
+   "input_type": "question",
+   "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1809,
+    "score": 25.073560457166625,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 59678,
+    "end": 60865
+   },
+   {
+    "chunk": 4103,
+    "score": 23.333329973061915,
+    "document": "sc-796c056cd27c4167",
+    "start": 22747,
+    "end": 23906
+   },
+   {
+    "chunk": 4104,
+    "score": 22.432564112069432,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1849,
+    "score": 22.183995721860292,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1887,
+    "score": 19.61626683739929,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 7582,
+    "end": 8764
+   },
+   {
+    "chunk": 4311,
+    "score": 19.136763401920273,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11136,
+    "end": 12244
+   },
+   {
+    "chunk": 4106,
+    "score": 19.07286988054244,
+    "document": "sc-796c056cd27c4167",
+    "start": 24850,
+    "end": 26017
+   },
+   {
+    "chunk": 1886,
+    "score": 18.251019051846622,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 6924,
+    "end": 8046
+   },
+   {
+    "chunk": 1839,
+    "score": 18.19431800376642,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 1805,
+    "score": 17.990025140793193,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4312,
+    "score": 17.830707884215133,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11800,
+    "end": 12948
+   },
+   {
+    "chunk": 4109,
+    "score": 17.793242703465552,
+    "document": "sc-796c056cd27c4167",
+    "start": 26928,
+    "end": 28018
+   },
+   {
+    "chunk": 4298,
+    "score": 17.359324314852245,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 2155,
+    "end": 3291
+   },
+   {
+    "chunk": 4305,
+    "score": 17.294501107082414,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 7023,
+    "end": 8177
+   },
+   {
+    "chunk": 1838,
+    "score": 17.20668805764504,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 4112,
+    "score": 16.940640522236578,
+    "document": "sc-796c056cd27c4167",
+    "start": 28970,
+    "end": 30171
+   },
+   {
+    "chunk": 1810,
+    "score": 16.87952665735839,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 1811,
+    "score": 16.763416550026985,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61085,
+    "end": 62235
+   },
+   {
+    "chunk": 1880,
+    "score": 16.576590888339094,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 2829,
+    "end": 3985
+   },
+   {
+    "chunk": 4073,
+    "score": 16.45600581147648,
+    "document": "sc-796c056cd27c4167",
+    "start": 2176,
+    "end": 3364
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q01",
+   "input_type": "question",
+   "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1887,
+    "score": 0.645283579826355,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 7582,
+    "end": 8764
+   },
+   {
+    "chunk": 4106,
+    "score": 0.6135545372962952,
+    "document": "sc-796c056cd27c4167",
+    "start": 24850,
+    "end": 26017
+   },
+   {
+    "chunk": 1888,
+    "score": 0.6037305593490601,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 8270,
+    "end": 9490
+   },
+   {
+    "chunk": 4073,
+    "score": 0.594902753829956,
+    "document": "sc-796c056cd27c4167",
+    "start": 2176,
+    "end": 3364
+   },
+   {
+    "chunk": 4110,
+    "score": 0.582913339138031,
+    "document": "sc-796c056cd27c4167",
+    "start": 27631,
+    "end": 28737
+   },
+   {
+    "chunk": 1809,
+    "score": 0.5717778205871582,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 59678,
+    "end": 60865
+   },
+   {
+    "chunk": 4111,
+    "score": 0.5663243532180786,
+    "document": "sc-796c056cd27c4167",
+    "start": 28263,
+    "end": 29448
+   },
+   {
+    "chunk": 1839,
+    "score": 0.5575659275054932,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 4104,
+    "score": 0.5564611554145813,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1392,
+    "score": 0.5542789697647095,
+    "document": "sc-1de9278f634d1c5c",
+    "start": 3532,
+    "end": 4650
+   },
+   {
+    "chunk": 4112,
+    "score": 0.551325798034668,
+    "document": "sc-796c056cd27c4167",
+    "start": 28970,
+    "end": 30171
+   },
+   {
+    "chunk": 4311,
+    "score": 0.5510588884353638,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11136,
+    "end": 12244
+   },
+   {
+    "chunk": 1840,
+    "score": 0.5471878051757812,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1805,
+    "score": 0.5408132076263428,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4312,
+    "score": 0.5392197370529175,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11800,
+    "end": 12948
+   },
+   {
+    "chunk": 1792,
+    "score": 0.5304118394851685,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 47844,
+    "end": 49012
+   },
+   {
+    "chunk": 1810,
+    "score": 0.5290486812591553,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 1811,
+    "score": 0.5241888761520386,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61085,
+    "end": 62235
+   },
+   {
+    "chunk": 4313,
+    "score": 0.5213099718093872,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 12500,
+    "end": 13688
+   },
+   {
+    "chunk": 4109,
+    "score": 0.520176887512207,
+    "document": "sc-796c056cd27c4167",
+    "start": 26928,
+    "end": 28018
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q01",
+   "input_type": "question",
+   "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1887,
+    "score": 0.07448275862068965,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 7582,
+    "end": 8764
+   },
+   {
+    "chunk": 1809,
+    "score": 0.07333333333333333,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 59678,
+    "end": 60865
+   },
+   {
+    "chunk": 4106,
+    "score": 0.0707196029776675,
+    "document": "sc-796c056cd27c4167",
+    "start": 24850,
+    "end": 26017
+   },
+   {
+    "chunk": 4104,
+    "score": 0.06734006734006734,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1839,
+    "score": 0.061553030303030304,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 4311,
+    "score": 0.06111111111111111,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11136,
+    "end": 12244
+   },
+   {
+    "chunk": 4073,
+    "score": 0.05844155844155844,
+    "document": "sc-796c056cd27c4167",
+    "start": 2176,
+    "end": 3364
+   },
+   {
+    "chunk": 1888,
+    "score": 0.05744520030234315,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 8270,
+    "end": 9490
+   },
+   {
+    "chunk": 1805,
+    "score": 0.05572755417956656,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4312,
+    "score": 0.054212454212454214,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11800,
+    "end": 12948
+   },
+   {
+    "chunk": 4112,
+    "score": 0.053571428571428575,
+    "document": "sc-796c056cd27c4167",
+    "start": 28970,
+    "end": 30171
+   },
+   {
+    "chunk": 4111,
+    "score": 0.053534660260809885,
+    "document": "sc-796c056cd27c4167",
+    "start": 28263,
+    "end": 29448
+   },
+   {
+    "chunk": 4110,
+    "score": 0.05087620124364048,
+    "document": "sc-796c056cd27c4167",
+    "start": 27631,
+    "end": 28737
+   },
+   {
+    "chunk": 4109,
+    "score": 0.050505050505050504,
+    "document": "sc-796c056cd27c4167",
+    "start": 26928,
+    "end": 28018
+   },
+   {
+    "chunk": 4103,
+    "score": 0.05008944543828265,
+    "document": "sc-796c056cd27c4167",
+    "start": 22747,
+    "end": 23906
+   },
+   {
+    "chunk": 1810,
+    "score": 0.04878048780487805,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 1838,
+    "score": 0.04786324786324786,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 1840,
+    "score": 0.04786036036036036,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1811,
+    "score": 0.047619047619047616,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61085,
+    "end": 62235
+   },
+   {
+    "chunk": 4305,
+    "score": 0.046723952738990326,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 7023,
+    "end": 8177
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q01",
+   "input_type": "question",
+   "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1809,
+    "score": 3.314168642642715,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 59678,
+    "end": 60865
+   },
+   {
+    "chunk": 4104,
+    "score": 3.305744367596657,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 4103,
+    "score": 3.3012437275035578,
+    "document": "sc-796c056cd27c4167",
+    "start": 22747,
+    "end": 23906
+   },
+   {
+    "chunk": 1839,
+    "score": 2.6964083771497713,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 1840,
+    "score": 2.672587192626879,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1887,
+    "score": 2.662992086133742,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 7582,
+    "end": 8764
+   },
+   {
+    "chunk": 4109,
+    "score": 2.662992086133742,
+    "document": "sc-796c056cd27c4167",
+    "start": 26928,
+    "end": 28018
+   },
+   {
+    "chunk": 4106,
+    "score": 2.6615625121865323,
+    "document": "sc-796c056cd27c4167",
+    "start": 24850,
+    "end": 26017
+   },
+   {
+    "chunk": 4111,
+    "score": 2.6615625121865323,
+    "document": "sc-796c056cd27c4167",
+    "start": 28263,
+    "end": 29448
+   },
+   {
+    "chunk": 4311,
+    "score": 2.660175612088493,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11136,
+    "end": 12244
+   },
+   {
+    "chunk": 1888,
+    "score": 2.660175612088493,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 8270,
+    "end": 9490
+   },
+   {
+    "chunk": 4112,
+    "score": 2.6562526660968957,
+    "document": "sc-796c056cd27c4167",
+    "start": 28970,
+    "end": 30171
+   },
+   {
+    "chunk": 4305,
+    "score": 2.6562526660968957,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 7023,
+    "end": 8177
+   },
+   {
+    "chunk": 1811,
+    "score": 2.650411835398296,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61085,
+    "end": 62235
+   },
+   {
+    "chunk": 1838,
+    "score": 2.6472667727144343,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 4073,
+    "score": 2.646271499713212,
+    "document": "sc-796c056cd27c4167",
+    "start": 2176,
+    "end": 3364
+   },
+   {
+    "chunk": 4312,
+    "score": 2.6453011085370206,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11800,
+    "end": 12948
+   },
+   {
+    "chunk": 1805,
+    "score": 2.6218611134024083,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 1810,
+    "score": 2.5955331265412944,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 4110,
+    "score": 2.0231883009369476,
+    "document": "sc-796c056cd27c4167",
+    "start": 27631,
+    "end": 28737
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q01",
+   "input_type": "question",
+   "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1809,
+    "score": 3.983402822566613,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 59678,
+    "end": 60865
+   },
+   {
+    "chunk": 4104,
+    "score": 3.942814516998446,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 4103,
+    "score": 3.6946032220448517,
+    "document": "sc-796c056cd27c4167",
+    "start": 22747,
+    "end": 23906
+   },
+   {
+    "chunk": 1887,
+    "score": 3.612990081636724,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 7582,
+    "end": 8764
+   },
+   {
+    "chunk": 4106,
+    "score": 3.54131216400215,
+    "document": "sc-796c056cd27c4167",
+    "start": 24850,
+    "end": 26017
+   },
+   {
+    "chunk": 1888,
+    "score": 3.518388217001747,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 8270,
+    "end": 9490
+   },
+   {
+    "chunk": 4073,
+    "score": 3.4879904241307624,
+    "document": "sc-796c056cd27c4167",
+    "start": 2176,
+    "end": 3364
+   },
+   {
+    "chunk": 1839,
+    "score": 3.443757114206518,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 4111,
+    "score": 3.43626345190604,
+    "document": "sc-796c056cd27c4167",
+    "start": 28263,
+    "end": 29448
+   },
+   {
+    "chunk": 1840,
+    "score": 3.4022343668249104,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 4311,
+    "score": 3.4012366263098546,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11136,
+    "end": 12244
+   },
+   {
+    "chunk": 4112,
+    "score": 3.3987935477717057,
+    "document": "sc-796c056cd27c4167",
+    "start": 28970,
+    "end": 30171
+   },
+   {
+    "chunk": 4312,
+    "score": 3.3633898647505296,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11800,
+    "end": 12948
+   },
+   {
+    "chunk": 1805,
+    "score": 3.3517615362958075,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4109,
+    "score": 3.334729533669327,
+    "document": "sc-796c056cd27c4167",
+    "start": 26928,
+    "end": 28018
+   },
+   {
+    "chunk": 1811,
+    "score": 3.3339146260694275,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61085,
+    "end": 62235
+   },
+   {
+    "chunk": 1838,
+    "score": 3.3168841554190136,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 1810,
+    "score": 3.305214663936337,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 4305,
+    "score": 3.3027057622846967,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 7023,
+    "end": 8177
+   },
+   {
+    "chunk": 4110,
+    "score": 2.9491674619079404,
+    "document": "sc-796c056cd27c4167",
+    "start": 27631,
+    "end": 28737
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q01",
+   "input_type": "question",
+   "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Graph",
+  "path": [
+   {
+    "source": "sc-2438a5933b0f5db1",
+    "node": "Contract Act §74",
+    "quote": "Section 74 of Indian Contract Act",
+    "start": 59861,
+    "chunk": 1809
+   },
+   {
+    "source": "sc-7e4e483983b04ca5",
+    "node": "Contract Act §74",
+    "quote": "Section 74 of the Indian Contract Act",
+    "start": 11345,
+    "chunk": 4311
+   }
+  ],
+  "results": [
+   {
+    "chunk": 4311,
+    "score": 0.06111111111111111,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11136,
+    "end": 12244
+   },
+   {
+    "chunk": 1887,
+    "score": 0.07448275862068965,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 7582,
+    "end": 8764
+   },
+   {
+    "chunk": 1809,
+    "score": 0.07333333333333333,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 59678,
+    "end": 60865
+   },
+   {
+    "chunk": 4106,
+    "score": 0.0707196029776675,
+    "document": "sc-796c056cd27c4167",
+    "start": 24850,
+    "end": 26017
+   },
+   {
+    "chunk": 4104,
+    "score": 0.06734006734006734,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1839,
+    "score": 0.061553030303030304,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 4073,
+    "score": 0.05844155844155844,
+    "document": "sc-796c056cd27c4167",
+    "start": 2176,
+    "end": 3364
+   },
+   {
+    "chunk": 1888,
+    "score": 0.05744520030234315,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 8270,
+    "end": 9490
+   },
+   {
+    "chunk": 1805,
+    "score": 0.05572755417956656,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4312,
+    "score": 0.054212454212454214,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 11800,
+    "end": 12948
+   },
+   {
+    "chunk": 4112,
+    "score": 0.053571428571428575,
+    "document": "sc-796c056cd27c4167",
+    "start": 28970,
+    "end": 30171
+   },
+   {
+    "chunk": 4111,
+    "score": 0.053534660260809885,
+    "document": "sc-796c056cd27c4167",
+    "start": 28263,
+    "end": 29448
+   },
+   {
+    "chunk": 4110,
+    "score": 0.05087620124364048,
+    "document": "sc-796c056cd27c4167",
+    "start": 27631,
+    "end": 28737
+   },
+   {
+    "chunk": 4109,
+    "score": 0.050505050505050504,
+    "document": "sc-796c056cd27c4167",
+    "start": 26928,
+    "end": 28018
+   },
+   {
+    "chunk": 4103,
+    "score": 0.05008944543828265,
+    "document": "sc-796c056cd27c4167",
+    "start": 22747,
+    "end": 23906
+   },
+   {
+    "chunk": 1810,
+    "score": 0.04878048780487805,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 1838,
+    "score": 0.04786324786324786,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 1840,
+    "score": 0.04786036036036036,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1811,
+    "score": 0.047619047619047616,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61085,
+    "end": 62235
+   },
+   {
+    "chunk": 4305,
+    "score": 0.046723952738990326,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 7023,
+    "end": 8177
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q02",
+   "input_type": "question",
+   "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 36.00045485319841,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1839,
+    "score": 33.260452715981046,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 1840,
+    "score": 30.93222894851219,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1806,
+    "score": 30.03508460539146,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 57607,
+    "end": 58767
+   },
+   {
+    "chunk": 1893,
+    "score": 29.92833294664718,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 1805,
+    "score": 29.654135564166655,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 1838,
+    "score": 29.619739002451716,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 1813,
+    "score": 29.377779040133987,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 4317,
+    "score": 29.377779040133987,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 4113,
+    "score": 29.139376561603093,
+    "document": "sc-796c056cd27c4167",
+    "start": 29701,
+    "end": 30848
+   },
+   {
+    "chunk": 4105,
+    "score": 28.598739458108636,
+    "document": "sc-796c056cd27c4167",
+    "start": 24169,
+    "end": 25304
+   },
+   {
+    "chunk": 4101,
+    "score": 28.18660360864768,
+    "document": "sc-796c056cd27c4167",
+    "start": 21311,
+    "end": 22514
+   },
+   {
+    "chunk": 1804,
+    "score": 27.22758232472218,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56300,
+    "end": 57399
+   },
+   {
+    "chunk": 4309,
+    "score": 27.091328318270726,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 9778,
+    "end": 10897
+   },
+   {
+    "chunk": 1885,
+    "score": 26.592159023076082,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 6263,
+    "end": 7373
+   },
+   {
+    "chunk": 1835,
+    "score": 26.437225218906413,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 77481,
+    "end": 78675
+   },
+   {
+    "chunk": 1848,
+    "score": 26.184865314982694,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1810,
+    "score": 26.140752364921614,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 4104,
+    "score": 26.09592635307208,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 4100,
+    "score": 25.91160115388106,
+    "document": "sc-796c056cd27c4167",
+    "start": 20686,
+    "end": 21742
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q02",
+   "input_type": "question",
+   "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 0.7001280784606934,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1840,
+    "score": 0.6991763114929199,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1893,
+    "score": 0.6589829921722412,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 4105,
+    "score": 0.6432273387908936,
+    "document": "sc-796c056cd27c4167",
+    "start": 24169,
+    "end": 25304
+   },
+   {
+    "chunk": 1839,
+    "score": 0.6392099857330322,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 1849,
+    "score": 0.6256413459777832,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 4113,
+    "score": 0.6228018999099731,
+    "document": "sc-796c056cd27c4167",
+    "start": 29701,
+    "end": 30848
+   },
+   {
+    "chunk": 4318,
+    "score": 0.6188485026359558,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15969,
+    "end": 17116
+   },
+   {
+    "chunk": 4317,
+    "score": 0.6127049922943115,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1813,
+    "score": 0.6117283701896667,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 1805,
+    "score": 0.602191686630249,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4104,
+    "score": 0.6005816459655762,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1848,
+    "score": 0.5925545692443848,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1891,
+    "score": 0.5919615030288696,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 1844,
+    "score": 0.5874723196029663,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 83779,
+    "end": 84905
+   },
+   {
+    "chunk": 1812,
+    "score": 0.5856565237045288,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61795,
+    "end": 62895
+   },
+   {
+    "chunk": 4316,
+    "score": 0.5816105604171753,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   },
+   {
+    "chunk": 1806,
+    "score": 0.5722275972366333,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 57607,
+    "end": 58767
+   },
+   {
+    "chunk": 1841,
+    "score": 0.5657343864440918,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 81676,
+    "end": 82809
+   },
+   {
+    "chunk": 1794,
+    "score": 0.5641534328460693,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 49269,
+    "end": 50421
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q02",
+   "input_type": "question",
+   "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 0.08,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1840,
+    "score": 0.0754985754985755,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1839,
+    "score": 0.07294429708222812,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 1893,
+    "score": 0.07151979565772669,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 4105,
+    "score": 0.06428571428571428,
+    "document": "sc-796c056cd27c4167",
+    "start": 24169,
+    "end": 25304
+   },
+   {
+    "chunk": 1805,
+    "score": 0.06190476190476191,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4113,
+    "score": 0.061669829222011384,
+    "document": "sc-796c056cd27c4167",
+    "start": 29701,
+    "end": 30848
+   },
+   {
+    "chunk": 1813,
+    "score": 0.06066176470588235,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 4317,
+    "score": 0.06060606060606061,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1806,
+    "score": 0.05952380952380952,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 57607,
+    "end": 58767
+   },
+   {
+    "chunk": 1838,
+    "score": 0.05309139784946236,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 4318,
+    "score": 0.052526595744680854,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15969,
+    "end": 17116
+   },
+   {
+    "chunk": 1848,
+    "score": 0.051417270929466054,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 4104,
+    "score": 0.05103359173126615,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1891,
+    "score": 0.04805491990846682,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 4316,
+    "score": 0.046612466124661245,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   },
+   {
+    "chunk": 1849,
+    "score": 0.044444444444444446,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1810,
+    "score": 0.04380952380952381,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 1841,
+    "score": 0.042123738481790254,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 81676,
+    "end": 82809
+   },
+   {
+    "chunk": 4309,
+    "score": 0.04194078947368421,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 9778,
+    "end": 10897
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q02",
+   "input_type": "question",
+   "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 3.3205942785281097,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1893,
+    "score": 3.2776953720980755,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 4317,
+    "score": 2.839604465533297,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1813,
+    "score": 2.837901520633205,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 1839,
+    "score": 2.8275243200938607,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 4318,
+    "score": 2.827158250954849,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15969,
+    "end": 17116
+   },
+   {
+    "chunk": 1848,
+    "score": 2.799044280567971,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1840,
+    "score": 2.7917925433095223,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 4113,
+    "score": 2.786680396407441,
+    "document": "sc-796c056cd27c4167",
+    "start": 29701,
+    "end": 30848
+   },
+   {
+    "chunk": 1806,
+    "score": 2.7818928302610475,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 57607,
+    "end": 58767
+   },
+   {
+    "chunk": 4309,
+    "score": 2.7553435998128655,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 9778,
+    "end": 10897
+   },
+   {
+    "chunk": 1838,
+    "score": 2.753811913440855,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 1805,
+    "score": 2.335943512182994,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4105,
+    "score": 2.3060756279287893,
+    "document": "sc-796c056cd27c4167",
+    "start": 24169,
+    "end": 25304
+   },
+   {
+    "chunk": 4104,
+    "score": 2.3060756279287893,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1891,
+    "score": 2.3045331550330324,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 1810,
+    "score": 2.303033528606602,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 4316,
+    "score": 2.2987745895555394,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   },
+   {
+    "chunk": 1841,
+    "score": 2.297429661434151,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 81676,
+    "end": 82809
+   },
+   {
+    "chunk": 1849,
+    "score": 1.3836453767572738,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q02",
+   "input_type": "question",
+   "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 4.269877922465397,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1893,
+    "score": 4.14515574591029,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 1840,
+    "score": 3.8414997610453048,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1839,
+    "score": 3.7357833116744636,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 4318,
+    "score": 3.6862491569588567,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15969,
+    "end": 17116
+   },
+   {
+    "chunk": 4317,
+    "score": 3.6822194071304404,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1813,
+    "score": 3.6787289758555097,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 4113,
+    "score": 3.6676715771741977,
+    "document": "sc-796c056cd27c4167",
+    "start": 29701,
+    "end": 30848
+   },
+   {
+    "chunk": 1848,
+    "score": 3.607985188358069,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1806,
+    "score": 3.5514788897123966,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 57607,
+    "end": 58767
+   },
+   {
+    "chunk": 1838,
+    "score": 3.5035626202835353,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 4309,
+    "score": 3.421791877161514,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 9778,
+    "end": 10897
+   },
+   {
+    "chunk": 4105,
+    "score": 3.320186297811251,
+    "document": "sc-796c056cd27c4167",
+    "start": 24169,
+    "end": 25304
+   },
+   {
+    "chunk": 1805,
+    "score": 3.2520359735447197,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4104,
+    "score": 3.225334346772336,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1891,
+    "score": 3.2049675244811313,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 4316,
+    "score": 3.1774874232636963,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   },
+   {
+    "chunk": 1841,
+    "score": 3.1411347571847434,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 81676,
+    "end": 82809
+   },
+   {
+    "chunk": 1810,
+    "score": 3.1314640875286353,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 1849,
+    "score": 2.5252601456790744,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q02",
+   "input_type": "question",
+   "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Graph",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 0.08,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1840,
+    "score": 0.0754985754985755,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1839,
+    "score": 0.07294429708222812,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80280,
+    "end": 81429
+   },
+   {
+    "chunk": 1893,
+    "score": 0.07151979565772669,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 4105,
+    "score": 0.06428571428571428,
+    "document": "sc-796c056cd27c4167",
+    "start": 24169,
+    "end": 25304
+   },
+   {
+    "chunk": 1805,
+    "score": 0.06190476190476191,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 56948,
+    "end": 58075
+   },
+   {
+    "chunk": 4113,
+    "score": 0.061669829222011384,
+    "document": "sc-796c056cd27c4167",
+    "start": 29701,
+    "end": 30848
+   },
+   {
+    "chunk": 1813,
+    "score": 0.06066176470588235,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 4317,
+    "score": 0.06060606060606061,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1806,
+    "score": 0.05952380952380952,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 57607,
+    "end": 58767
+   },
+   {
+    "chunk": 1838,
+    "score": 0.05309139784946236,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 79579,
+    "end": 80736
+   },
+   {
+    "chunk": 4318,
+    "score": 0.052526595744680854,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15969,
+    "end": 17116
+   },
+   {
+    "chunk": 1848,
+    "score": 0.051417270929466054,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 4104,
+    "score": 0.05103359173126615,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   },
+   {
+    "chunk": 1891,
+    "score": 0.04805491990846682,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 4316,
+    "score": 0.046612466124661245,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   },
+   {
+    "chunk": 1849,
+    "score": 0.044444444444444446,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1810,
+    "score": 0.04380952380952381,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 60355,
+    "end": 61553
+   },
+   {
+    "chunk": 1841,
+    "score": 0.042123738481790254,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 81676,
+    "end": 82809
+   },
+   {
+    "chunk": 4309,
+    "score": 0.04194078947368421,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 9778,
+    "end": 10897
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q03",
+   "input_type": "question",
+   "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1846,
+    "score": 53.342391346152525,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85148,
+    "end": 86331
+   },
+   {
+    "chunk": 1859,
+    "score": 36.68814363954341,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 94233,
+    "end": 95431
+   },
+   {
+    "chunk": 1802,
+    "score": 35.729933317194835,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 54849,
+    "end": 56040
+   },
+   {
+    "chunk": 1847,
+    "score": 35.3243575171967,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85874,
+    "end": 87068
+   },
+   {
+    "chunk": 1858,
+    "score": 33.37645136666491,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 93593,
+    "end": 94736
+   },
+   {
+    "chunk": 1892,
+    "score": 32.95356597154543,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1849,
+    "score": 31.92991822952361,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1891,
+    "score": 31.26696062379235,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 1845,
+    "score": 31.246309827043767,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 84448,
+    "end": 85631
+   },
+   {
+    "chunk": 1803,
+    "score": 29.282118665359903,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 55559,
+    "end": 56729
+   },
+   {
+    "chunk": 1801,
+    "score": 28.7126725241227,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 54123,
+    "end": 55320
+   },
+   {
+    "chunk": 1848,
+    "score": 26.738979912131374,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1852,
+    "score": 26.188718515607267,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 89406,
+    "end": 90582
+   },
+   {
+    "chunk": 1893,
+    "score": 25.608688035870472,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 1800,
+    "score": 23.825847576020244,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 53462,
+    "end": 54605
+   },
+   {
+    "chunk": 1850,
+    "score": 23.17326520928131,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87976,
+    "end": 89165
+   },
+   {
+    "chunk": 1807,
+    "score": 23.022346091179877,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 58316,
+    "end": 59454
+   },
+   {
+    "chunk": 1890,
+    "score": 22.109871901975584,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 9737,
+    "end": 10867
+   },
+   {
+    "chunk": 1840,
+    "score": 22.041618807617407,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 4316,
+    "score": 21.440322126045405,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q03",
+   "input_type": "question",
+   "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 0.698538064956665,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 4317,
+    "score": 0.6547329425811768,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1848,
+    "score": 0.6521702408790588,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1849,
+    "score": 0.6307979226112366,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1860,
+    "score": 0.6188085079193115,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 94968,
+    "end": 95528
+   },
+   {
+    "chunk": 1847,
+    "score": 0.6102577447891235,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85874,
+    "end": 87068
+   },
+   {
+    "chunk": 1813,
+    "score": 0.6058928966522217,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 1859,
+    "score": 0.5969613790512085,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 94233,
+    "end": 95431
+   },
+   {
+    "chunk": 4114,
+    "score": 0.5947648286819458,
+    "document": "sc-796c056cd27c4167",
+    "start": 30403,
+    "end": 31548
+   },
+   {
+    "chunk": 4105,
+    "score": 0.5880265831947327,
+    "document": "sc-796c056cd27c4167",
+    "start": 24169,
+    "end": 25304
+   },
+   {
+    "chunk": 1812,
+    "score": 0.5869899988174438,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61795,
+    "end": 62895
+   },
+   {
+    "chunk": 1891,
+    "score": 0.5865308046340942,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 1893,
+    "score": 0.5763763785362244,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 1806,
+    "score": 0.5707395672798157,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 57607,
+    "end": 58767
+   },
+   {
+    "chunk": 1817,
+    "score": 0.5693604946136475,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 65213,
+    "end": 66404
+   },
+   {
+    "chunk": 1840,
+    "score": 0.5672948360443115,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1802,
+    "score": 0.5621878504753113,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 54849,
+    "end": 56040
+   },
+   {
+    "chunk": 1852,
+    "score": 0.5544376969337463,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 89406,
+    "end": 90582
+   },
+   {
+    "chunk": 4316,
+    "score": 0.5541583299636841,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   },
+   {
+    "chunk": 4104,
+    "score": 0.5529348850250244,
+    "document": "sc-796c056cd27c4167",
+    "start": 23427,
+    "end": 24624
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q03",
+   "input_type": "question",
+   "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1892,
+    "score": 0.07333333333333333,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1859,
+    "score": 0.06971153846153846,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 94233,
+    "end": 95431
+   },
+   {
+    "chunk": 1847,
+    "score": 0.06904761904761905,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85874,
+    "end": 87068
+   },
+   {
+    "chunk": 1849,
+    "score": 0.06797235023041474,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1848,
+    "score": 0.06481481481481481,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1802,
+    "score": 0.06142728093947606,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 54849,
+    "end": 56040
+   },
+   {
+    "chunk": 1846,
+    "score": 0.0596078431372549,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85148,
+    "end": 86331
+   },
+   {
+    "chunk": 1891,
+    "score": 0.059027777777777776,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 4317,
+    "score": 0.05886970172684458,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1893,
+    "score": 0.05334281650071124,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 1813,
+    "score": 0.05309139784946236,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 1852,
+    "score": 0.05083655083655084,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 89406,
+    "end": 90582
+   },
+   {
+    "chunk": 1803,
+    "score": 0.04981992797118848,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 55559,
+    "end": 56729
+   },
+   {
+    "chunk": 1840,
+    "score": 0.04825581395348837,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 4316,
+    "score": 0.0459830866807611,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   },
+   {
+    "chunk": 1858,
+    "score": 0.04571871367686943,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 93593,
+    "end": 94736
+   },
+   {
+    "chunk": 1807,
+    "score": 0.04566683964711987,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 58316,
+    "end": 59454
+   },
+   {
+    "chunk": 1812,
+    "score": 0.04496487119437939,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61795,
+    "end": 62895
+   },
+   {
+    "chunk": 4114,
+    "score": 0.04479578392621871,
+    "document": "sc-796c056cd27c4167",
+    "start": 30403,
+    "end": 31548
+   },
+   {
+    "chunk": 4115,
+    "score": 0.043478260869565216,
+    "document": "sc-796c056cd27c4167",
+    "start": 31096,
+    "end": 32230
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q03",
+   "input_type": "question",
+   "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1846,
+    "score": 4.392860826090468,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85148,
+    "end": 86331
+   },
+   {
+    "chunk": 1849,
+    "score": 3.0188867227393583,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1859,
+    "score": 2.984815210330858,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 94233,
+    "end": 95431
+   },
+   {
+    "chunk": 1847,
+    "score": 2.623819322661321,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85874,
+    "end": 87068
+   },
+   {
+    "chunk": 1892,
+    "score": 2.60992955490537,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1891,
+    "score": 2.5957580851756017,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 1802,
+    "score": 2.58884780660261,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 54849,
+    "end": 56040
+   },
+   {
+    "chunk": 1858,
+    "score": 2.5841302125768175,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 93593,
+    "end": 94736
+   },
+   {
+    "chunk": 1852,
+    "score": 2.5157188668314063,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 89406,
+    "end": 90582
+   },
+   {
+    "chunk": 1893,
+    "score": 2.155956391752592,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 1803,
+    "score": 2.149246885370573,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 55559,
+    "end": 56729
+   },
+   {
+    "chunk": 1848,
+    "score": 2.1354401056597756,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1840,
+    "score": 2.1268065086067196,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 4115,
+    "score": 2.10638835044424,
+    "document": "sc-796c056cd27c4167",
+    "start": 31096,
+    "end": 32230
+   },
+   {
+    "chunk": 1807,
+    "score": 2.0990873120709903,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 58316,
+    "end": 59454
+   },
+   {
+    "chunk": 1812,
+    "score": 1.686380426159436,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61795,
+    "end": 62895
+   },
+   {
+    "chunk": 4114,
+    "score": 1.6838767020387868,
+    "document": "sc-796c056cd27c4167",
+    "start": 30403,
+    "end": 31548
+   },
+   {
+    "chunk": 4317,
+    "score": 1.681510168280913,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1813,
+    "score": 1.680374871680852,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 4316,
+    "score": 1.6792698496567924,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q03",
+   "input_type": "question",
+   "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 1846,
+    "score": 4.781845417226166,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85148,
+    "end": 86331
+   },
+   {
+    "chunk": 1849,
+    "score": 3.8692325305456903,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 87307,
+    "end": 88439
+   },
+   {
+    "chunk": 1859,
+    "score": 3.767599158703417,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 94233,
+    "end": 95431
+   },
+   {
+    "chunk": 1892,
+    "score": 3.6843443341881654,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11090,
+    "end": 12245
+   },
+   {
+    "chunk": 1847,
+    "score": 3.49696111778217,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 85874,
+    "end": 87068
+   },
+   {
+    "chunk": 1891,
+    "score": 3.4242492869168295,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 10407,
+    "end": 11544
+   },
+   {
+    "chunk": 1802,
+    "score": 3.3647568141219013,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 54849,
+    "end": 56040
+   },
+   {
+    "chunk": 1852,
+    "score": 3.2944769947529187,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 89406,
+    "end": 90582
+   },
+   {
+    "chunk": 1848,
+    "score": 3.1967139285369166,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 86575,
+    "end": 87736
+   },
+   {
+    "chunk": 1858,
+    "score": 3.1631956435570885,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 93593,
+    "end": 94736
+   },
+   {
+    "chunk": 1893,
+    "score": 3.0422324747575296,
+    "document": "sc-26aa2adfaf277f30",
+    "start": 11778,
+    "end": 12944
+   },
+   {
+    "chunk": 1840,
+    "score": 3.0030353917670656,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 80945,
+    "end": 82091
+   },
+   {
+    "chunk": 1803,
+    "score": 2.9681257256247022,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 55559,
+    "end": 56729
+   },
+   {
+    "chunk": 4115,
+    "score": 2.9509398427887827,
+    "document": "sc-796c056cd27c4167",
+    "start": 31096,
+    "end": 32230
+   },
+   {
+    "chunk": 1807,
+    "score": 2.939945497219444,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 58316,
+    "end": 59454
+   },
+   {
+    "chunk": 4317,
+    "score": 2.8338291382067866,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 15283,
+    "end": 16410
+   },
+   {
+    "chunk": 1813,
+    "score": 2.724320965921465,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 62444,
+    "end": 63597
+   },
+   {
+    "chunk": 4114,
+    "score": 2.702280824804687,
+    "document": "sc-796c056cd27c4167",
+    "start": 30403,
+    "end": 31548
+   },
+   {
+    "chunk": 1812,
+    "score": 2.6869262791693584,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 61795,
+    "end": 62895
+   },
+   {
+    "chunk": 4316,
+    "score": 2.6083982766303837,
+    "document": "sc-7e4e483983b04ca5",
+    "start": 14600,
+    "end": 15720
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q04",
+   "input_type": "question",
+   "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 7713,
+    "score": 38.648425185601795,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 7715,
+    "score": 37.17435077036176,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 7716,
+    "score": 37.10612393368381,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14769,
+    "end": 15959
+   },
+   {
+    "chunk": 5352,
+    "score": 32.203073992969415,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 7712,
+    "score": 31.022522085979116,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 7705,
+    "score": 30.334745335809757,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6957,
+    "end": 8103
+   },
+   {
+    "chunk": 5353,
+    "score": 29.705517390134972,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 5348,
+    "score": 27.87503931106436,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 45463,
+    "end": 46661
+   },
+   {
+    "chunk": 7701,
+    "score": 26.86291322754458,
+    "document": "sc-efbf193a24e75f12",
+    "start": 4243,
+    "end": 5362
+   },
+   {
+    "chunk": 7704,
+    "score": 26.373571551076104,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6293,
+    "end": 7412
+   },
+   {
+    "chunk": 6746,
+    "score": 25.356919711549683,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5160,
+    "end": 6434
+   },
+   {
+    "chunk": 6747,
+    "score": 24.963118813681422,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 7707,
+    "score": 24.635953975449517,
+    "document": "sc-efbf193a24e75f12",
+    "start": 8340,
+    "end": 9494
+   },
+   {
+    "chunk": 7703,
+    "score": 24.154062531306863,
+    "document": "sc-efbf193a24e75f12",
+    "start": 5605,
+    "end": 6735
+   },
+   {
+    "chunk": 6740,
+    "score": 24.135024431557678,
+    "document": "sc-d49d61fc4803b680",
+    "start": 751,
+    "end": 1993
+   },
+   {
+    "chunk": 7706,
+    "score": 23.965811866274166,
+    "document": "sc-efbf193a24e75f12",
+    "start": 7632,
+    "end": 8814
+   },
+   {
+    "chunk": 5347,
+    "score": 23.57433007685448,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 44799,
+    "end": 45936
+   },
+   {
+    "chunk": 5346,
+    "score": 23.357545289374876,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 44107,
+    "end": 45225
+   },
+   {
+    "chunk": 6745,
+    "score": 23.004955535439002,
+    "document": "sc-d49d61fc4803b680",
+    "start": 4405,
+    "end": 5663
+   },
+   {
+    "chunk": 6759,
+    "score": 22.213447363525713,
+    "document": "sc-d49d61fc4803b680",
+    "start": 14440,
+    "end": 15656
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q04",
+   "input_type": "question",
+   "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 7715,
+    "score": 0.7065776586532593,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 7716,
+    "score": 0.6713356971740723,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14769,
+    "end": 15959
+   },
+   {
+    "chunk": 5352,
+    "score": 0.6430505514144897,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 5349,
+    "score": 0.6394650936126709,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 46197,
+    "end": 47387
+   },
+   {
+    "chunk": 7712,
+    "score": 0.6393802165985107,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 5348,
+    "score": 0.6240308284759521,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 45463,
+    "end": 46661
+   },
+   {
+    "chunk": 7710,
+    "score": 0.621863067150116,
+    "document": "sc-efbf193a24e75f12",
+    "start": 10454,
+    "end": 11645
+   },
+   {
+    "chunk": 7711,
+    "score": 0.6187233328819275,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   },
+   {
+    "chunk": 7708,
+    "score": 0.6150278449058533,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   },
+   {
+    "chunk": 7709,
+    "score": 0.6071367263793945,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 7707,
+    "score": 0.5936985015869141,
+    "document": "sc-efbf193a24e75f12",
+    "start": 8340,
+    "end": 9494
+   },
+   {
+    "chunk": 7705,
+    "score": 0.5839353799819946,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6957,
+    "end": 8103
+   },
+   {
+    "chunk": 7703,
+    "score": 0.5622596740722656,
+    "document": "sc-efbf193a24e75f12",
+    "start": 5605,
+    "end": 6735
+   },
+   {
+    "chunk": 5347,
+    "score": 0.5619560480117798,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 44799,
+    "end": 45936
+   },
+   {
+    "chunk": 6739,
+    "score": 0.5619528293609619,
+    "document": "sc-d49d61fc4803b680",
+    "start": 0,
+    "end": 1245
+   },
+   {
+    "chunk": 7702,
+    "score": 0.5592849254608154,
+    "document": "sc-efbf193a24e75f12",
+    "start": 4927,
+    "end": 6072
+   },
+   {
+    "chunk": 6740,
+    "score": 0.5579374432563782,
+    "document": "sc-d49d61fc4803b680",
+    "start": 751,
+    "end": 1993
+   },
+   {
+    "chunk": 7704,
+    "score": 0.557656466960907,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6293,
+    "end": 7412
+   },
+   {
+    "chunk": 7713,
+    "score": 0.5576316118240356,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 6768,
+    "score": 0.5497044920921326,
+    "document": "sc-d49d61fc4803b680",
+    "start": 20712,
+    "end": 21883
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q04",
+   "input_type": "question",
+   "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 7715,
+    "score": 0.07846153846153847,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 7716,
+    "score": 0.0754985754985755,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14769,
+    "end": 15959
+   },
+   {
+    "chunk": 5352,
+    "score": 0.07275132275132275,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 7712,
+    "score": 0.06896551724137931,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 5348,
+    "score": 0.06458333333333333,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 45463,
+    "end": 46661
+   },
+   {
+    "chunk": 7713,
+    "score": 0.06325581395348837,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 7705,
+    "score": 0.06111111111111111,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6957,
+    "end": 8103
+   },
+   {
+    "chunk": 5349,
+    "score": 0.05793650793650794,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 46197,
+    "end": 47387
+   },
+   {
+    "chunk": 7707,
+    "score": 0.055598455598455596,
+    "document": "sc-efbf193a24e75f12",
+    "start": 8340,
+    "end": 9494
+   },
+   {
+    "chunk": 7703,
+    "score": 0.05334281650071124,
+    "document": "sc-efbf193a24e75f12",
+    "start": 5605,
+    "end": 6735
+   },
+   {
+    "chunk": 7704,
+    "score": 0.05322128851540616,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6293,
+    "end": 7412
+   },
+   {
+    "chunk": 7708,
+    "score": 0.05113636363636363,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   },
+   {
+    "chunk": 7710,
+    "score": 0.05077658303464755,
+    "document": "sc-efbf193a24e75f12",
+    "start": 10454,
+    "end": 11645
+   },
+   {
+    "chunk": 5347,
+    "score": 0.050706033376123234,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 44799,
+    "end": 45936
+   },
+   {
+    "chunk": 6740,
+    "score": 0.050031269543464665,
+    "document": "sc-d49d61fc4803b680",
+    "start": 751,
+    "end": 1993
+   },
+   {
+    "chunk": 7709,
+    "score": 0.04827968923418424,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 6747,
+    "score": 0.048185941043083894,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 5353,
+    "score": 0.04788306451612903,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 6739,
+    "score": 0.04738015607580825,
+    "document": "sc-d49d61fc4803b680",
+    "start": 0,
+    "end": 1245
+   },
+   {
+    "chunk": 7711,
+    "score": 0.04712301587301587,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q04",
+   "input_type": "question",
+   "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 7716,
+    "score": 2.90112784589547,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14769,
+    "end": 15959
+   },
+   {
+    "chunk": 7715,
+    "score": 2.8821837055918826,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 7713,
+    "score": 2.8630880992601857,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 6747,
+    "score": 2.1892427697282035,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 7712,
+    "score": 2.176208361524242,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 5353,
+    "score": 2.171728178886111,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 5352,
+    "score": 2.1675718648724236,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 6740,
+    "score": 2.116907567762333,
+    "document": "sc-d49d61fc4803b680",
+    "start": 751,
+    "end": 1993
+   },
+   {
+    "chunk": 5347,
+    "score": 1.8606840607531563,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 44799,
+    "end": 45936
+   },
+   {
+    "chunk": 7705,
+    "score": 1.851543253568841,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6957,
+    "end": 8103
+   },
+   {
+    "chunk": 7704,
+    "score": 1.8367443594091486,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6293,
+    "end": 7412
+   },
+   {
+    "chunk": 7703,
+    "score": 1.8267776114673338,
+    "document": "sc-efbf193a24e75f12",
+    "start": 5605,
+    "end": 6735
+   },
+   {
+    "chunk": 5348,
+    "score": 1.8089938063162525,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 45463,
+    "end": 46661
+   },
+   {
+    "chunk": 7707,
+    "score": 1.8079450935540209,
+    "document": "sc-efbf193a24e75f12",
+    "start": 8340,
+    "end": 9494
+   },
+   {
+    "chunk": 7709,
+    "score": 1.7613072823781484,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 5349,
+    "score": 1.4530236310627873,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 46197,
+    "end": 47387
+   },
+   {
+    "chunk": 7708,
+    "score": 1.4482663933897193,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   },
+   {
+    "chunk": 6739,
+    "score": 1.4387294782432387,
+    "document": "sc-d49d61fc4803b680",
+    "start": 0,
+    "end": 1245
+   },
+   {
+    "chunk": 7710,
+    "score": 1.4183909176846148,
+    "document": "sc-efbf193a24e75f12",
+    "start": 10454,
+    "end": 11645
+   },
+   {
+    "chunk": 7711,
+    "score": 1.0795062925884993,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q04",
+   "input_type": "question",
+   "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 7715,
+    "score": 3.9296594823599813,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 7716,
+    "score": 3.864453235162422,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14769,
+    "end": 15959
+   },
+   {
+    "chunk": 7713,
+    "score": 3.5835939525940916,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 5352,
+    "score": 3.203060551059658,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 7712,
+    "score": 3.2015825177239954,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 6740,
+    "score": 2.976020309794023,
+    "document": "sc-d49d61fc4803b680",
+    "start": 751,
+    "end": 1993
+   },
+   {
+    "chunk": 6747,
+    "score": 2.9729869036117806,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 5348,
+    "score": 2.867120978082888,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 45463,
+    "end": 46661
+   },
+   {
+    "chunk": 5353,
+    "score": 2.8447660003194604,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 7705,
+    "score": 2.8093924368113328,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6957,
+    "end": 8103
+   },
+   {
+    "chunk": 7707,
+    "score": 2.7988444387174534,
+    "document": "sc-efbf193a24e75f12",
+    "start": 8340,
+    "end": 9494
+   },
+   {
+    "chunk": 7709,
+    "score": 2.7941175730144594,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 5347,
+    "score": 2.767582173698375,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 44799,
+    "end": 45936
+   },
+   {
+    "chunk": 7703,
+    "score": 2.743496808827632,
+    "document": "sc-efbf193a24e75f12",
+    "start": 5605,
+    "end": 6735
+   },
+   {
+    "chunk": 7704,
+    "score": 2.7409736356673253,
+    "document": "sc-efbf193a24e75f12",
+    "start": 6293,
+    "end": 7412
+   },
+   {
+    "chunk": 5349,
+    "score": 2.6098322324056857,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 46197,
+    "end": 47387
+   },
+   {
+    "chunk": 7708,
+    "score": 2.55179669042776,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   },
+   {
+    "chunk": 7710,
+    "score": 2.5453591688537323,
+    "document": "sc-efbf193a24e75f12",
+    "start": 10454,
+    "end": 11645
+   },
+   {
+    "chunk": 6739,
+    "score": 2.426365502489032,
+    "document": "sc-d49d61fc4803b680",
+    "start": 0,
+    "end": 1245
+   },
+   {
+    "chunk": 7711,
+    "score": 2.259984243282725,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q05",
+   "input_type": "question",
+   "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 3153,
+    "score": 27.408515771851825,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 6761,
+    "score": 22.129168201106054,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15875,
+    "end": 17021
+   },
+   {
+    "chunk": 6365,
+    "score": 22.053387491194737,
+    "document": "sc-cda23a965265eca6",
+    "start": 23448,
+    "end": 24626
+   },
+   {
+    "chunk": 3152,
+    "score": 21.36880134766694,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 3151,
+    "score": 21.18945588002069,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 6764,
+    "score": 20.91957498519178,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 3150,
+    "score": 19.73747779968704,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 5802,
+    "end": 6987
+   },
+   {
+    "chunk": 3145,
+    "score": 18.488413980801177,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 6760,
+    "score": 18.297418859737643,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15185,
+    "end": 16336
+   },
+   {
+    "chunk": 3144,
+    "score": 17.8987706252903,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 1597,
+    "end": 2740
+   },
+   {
+    "chunk": 6762,
+    "score": 17.72777014247565,
+    "document": "sc-d49d61fc4803b680",
+    "start": 16555,
+    "end": 17716
+   },
+   {
+    "chunk": 6359,
+    "score": 17.414685520685637,
+    "document": "sc-cda23a965265eca6",
+    "start": 19244,
+    "end": 20407
+   },
+   {
+    "chunk": 3830,
+    "score": 17.07196559947368,
+    "document": "sc-71a194b827fe7b96",
+    "start": 26391,
+    "end": 27658
+   },
+   {
+    "chunk": 6754,
+    "score": 17.01998969130086,
+    "document": "sc-d49d61fc4803b680",
+    "start": 10845,
+    "end": 12060
+   },
+   {
+    "chunk": 3831,
+    "score": 16.754944739535183,
+    "document": "sc-71a194b827fe7b96",
+    "start": 27126,
+    "end": 28373
+   },
+   {
+    "chunk": 3143,
+    "score": 16.336894055961803,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 841,
+    "end": 2084
+   },
+   {
+    "chunk": 6755,
+    "score": 15.92514231024692,
+    "document": "sc-d49d61fc4803b680",
+    "start": 11571,
+    "end": 12808
+   },
+   {
+    "chunk": 6364,
+    "score": 15.64882966529618,
+    "document": "sc-cda23a965265eca6",
+    "start": 22775,
+    "end": 23958
+   },
+   {
+    "chunk": 3142,
+    "score": 15.622828085170843,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 0,
+    "end": 1352
+   },
+   {
+    "chunk": 1829,
+    "score": 15.40975644397476,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 73424,
+    "end": 74591
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q05",
+   "input_type": "question",
+   "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 3153,
+    "score": 0.7320818901062012,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 3152,
+    "score": 0.6889679431915283,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 6764,
+    "score": 0.6733831167221069,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 7838,
+    "score": 0.639258086681366,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 20389,
+    "end": 21527
+   },
+   {
+    "chunk": 6761,
+    "score": 0.6355189085006714,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15875,
+    "end": 17021
+   },
+   {
+    "chunk": 3831,
+    "score": 0.6337214708328247,
+    "document": "sc-71a194b827fe7b96",
+    "start": 27126,
+    "end": 28373
+   },
+   {
+    "chunk": 6783,
+    "score": 0.6275944709777832,
+    "document": "sc-d49d61fc4803b680",
+    "start": 31205,
+    "end": 32420
+   },
+   {
+    "chunk": 6363,
+    "score": 0.6253416538238525,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   },
+   {
+    "chunk": 6757,
+    "score": 0.611845076084137,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   },
+   {
+    "chunk": 3151,
+    "score": 0.6089422702789307,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 7835,
+    "score": 0.6050561666488647,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 18311,
+    "end": 19476
+   },
+   {
+    "chunk": 6392,
+    "score": 0.5994609594345093,
+    "document": "sc-cda23a965265eca6",
+    "start": 41913,
+    "end": 43106
+   },
+   {
+    "chunk": 7828,
+    "score": 0.5981598496437073,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 13561,
+    "end": 14677
+   },
+   {
+    "chunk": 3145,
+    "score": 0.5957135558128357,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 1728,
+    "score": 0.5913912057876587,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2762,
+    "end": 3937
+   },
+   {
+    "chunk": 3150,
+    "score": 0.5875673294067383,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 5802,
+    "end": 6987
+   },
+   {
+    "chunk": 7827,
+    "score": 0.5812690854072571,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 12855,
+    "end": 13989
+   },
+   {
+    "chunk": 6355,
+    "score": 0.5774967670440674,
+    "document": "sc-cda23a965265eca6",
+    "start": 16368,
+    "end": 17577
+   },
+   {
+    "chunk": 6353,
+    "score": 0.5769478678703308,
+    "document": "sc-cda23a965265eca6",
+    "start": 14891,
+    "end": 16147
+   },
+   {
+    "chunk": 6354,
+    "score": 0.5741303563117981,
+    "document": "sc-cda23a965265eca6",
+    "start": 15640,
+    "end": 16878
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q05",
+   "input_type": "question",
+   "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 3153,
+    "score": 0.08,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 3152,
+    "score": 0.07417582417582418,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 6761,
+    "score": 0.07294429708222812,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15875,
+    "end": 17021
+   },
+   {
+    "chunk": 6764,
+    "score": 0.07037037037037036,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 3151,
+    "score": 0.063894523326572,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 3831,
+    "score": 0.05897435897435897,
+    "document": "sc-71a194b827fe7b96",
+    "start": 27126,
+    "end": 28373
+   },
+   {
+    "chunk": 3145,
+    "score": 0.05756578947368421,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 3150,
+    "score": 0.05725806451612903,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 5802,
+    "end": 6987
+   },
+   {
+    "chunk": 6783,
+    "score": 0.05043988269794721,
+    "document": "sc-d49d61fc4803b680",
+    "start": 31205,
+    "end": 32420
+   },
+   {
+    "chunk": 3144,
+    "score": 0.04981992797118848,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 1597,
+    "end": 2740
+   },
+   {
+    "chunk": 6365,
+    "score": 0.04894179894179894,
+    "document": "sc-cda23a965265eca6",
+    "start": 23448,
+    "end": 24626
+   },
+   {
+    "chunk": 6760,
+    "score": 0.048484848484848485,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15185,
+    "end": 16336
+   },
+   {
+    "chunk": 3830,
+    "score": 0.04830362277170788,
+    "document": "sc-71a194b827fe7b96",
+    "start": 26391,
+    "end": 27658
+   },
+   {
+    "chunk": 6754,
+    "score": 0.04554655870445344,
+    "document": "sc-d49d61fc4803b680",
+    "start": 10845,
+    "end": 12060
+   },
+   {
+    "chunk": 6757,
+    "score": 0.04346092503987241,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   },
+   {
+    "chunk": 6766,
+    "score": 0.04173913043478261,
+    "document": "sc-d49d61fc4803b680",
+    "start": 19304,
+    "end": 20480
+   },
+   {
+    "chunk": 7828,
+    "score": 0.04131274131274131,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 13561,
+    "end": 14677
+   },
+   {
+    "chunk": 7838,
+    "score": 0.040616246498599434,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 20389,
+    "end": 21527
+   },
+   {
+    "chunk": 6759,
+    "score": 0.039282990083905414,
+    "document": "sc-d49d61fc4803b680",
+    "start": 14440,
+    "end": 15656
+   },
+   {
+    "chunk": 6363,
+    "score": 0.03800675675675676,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q05",
+   "input_type": "question",
+   "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 3153,
+    "score": 3.2979326940503277,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 6365,
+    "score": 3.2374036858408237,
+    "document": "sc-cda23a965265eca6",
+    "start": 23448,
+    "end": 24626
+   },
+   {
+    "chunk": 6760,
+    "score": 2.791176244004256,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15185,
+    "end": 16336
+   },
+   {
+    "chunk": 3152,
+    "score": 2.3571012652827736,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 3151,
+    "score": 2.353357143040082,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 3150,
+    "score": 2.351570175606069,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 5802,
+    "end": 6987
+   },
+   {
+    "chunk": 6764,
+    "score": 2.3222336636728675,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 3145,
+    "score": 2.297429661434151,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 6761,
+    "score": 2.2900489583289723,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15875,
+    "end": 17021
+   },
+   {
+    "chunk": 6783,
+    "score": 2.2878230319956643,
+    "document": "sc-d49d61fc4803b680",
+    "start": 31205,
+    "end": 32420
+   },
+   {
+    "chunk": 6754,
+    "score": 2.2878230319956643,
+    "document": "sc-d49d61fc4803b680",
+    "start": 10845,
+    "end": 12060
+   },
+   {
+    "chunk": 6759,
+    "score": 2.28467603269685,
+    "document": "sc-d49d61fc4803b680",
+    "start": 14440,
+    "end": 15656
+   },
+   {
+    "chunk": 3144,
+    "score": 2.2798871207203923,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 1597,
+    "end": 2740
+   },
+   {
+    "chunk": 3831,
+    "score": 1.8594625790895318,
+    "document": "sc-71a194b827fe7b96",
+    "start": 27126,
+    "end": 28373
+   },
+   {
+    "chunk": 3830,
+    "score": 1.8474373394159436,
+    "document": "sc-71a194b827fe7b96",
+    "start": 26391,
+    "end": 27658
+   },
+   {
+    "chunk": 6766,
+    "score": 1.83587460896057,
+    "document": "sc-d49d61fc4803b680",
+    "start": 19304,
+    "end": 20480
+   },
+   {
+    "chunk": 7828,
+    "score": 1.4198022327666484,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 13561,
+    "end": 14677
+   },
+   {
+    "chunk": 6757,
+    "score": 1.3845976861103064,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   },
+   {
+    "chunk": 6363,
+    "score": 0.9206299951342761,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   },
+   {
+    "chunk": 7838,
+    "score": 0.9184478666042886,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 20389,
+    "end": 21527
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q05",
+   "input_type": "question",
+   "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 3153,
+    "score": 4.323406909354855,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 6365,
+    "score": 3.7868513882038037,
+    "document": "sc-cda23a965265eca6",
+    "start": 23448,
+    "end": 24626
+   },
+   {
+    "chunk": 6760,
+    "score": 3.4830664822467967,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15185,
+    "end": 16336
+   },
+   {
+    "chunk": 3152,
+    "score": 3.4594390988894563,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 6764,
+    "score": 3.3997662194765073,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 6761,
+    "score": 3.2906351414548487,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15875,
+    "end": 17021
+   },
+   {
+    "chunk": 3151,
+    "score": 3.278548812680435,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 6783,
+    "score": 3.271286639094632,
+    "document": "sc-d49d61fc4803b680",
+    "start": 31205,
+    "end": 32420
+   },
+   {
+    "chunk": 3150,
+    "score": 3.2296236858182166,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 5802,
+    "end": 6987
+   },
+   {
+    "chunk": 3145,
+    "score": 3.207814004648236,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 3144,
+    "score": 3.0946945786185003,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 1597,
+    "end": 2740
+   },
+   {
+    "chunk": 6754,
+    "score": 3.0929933256010047,
+    "document": "sc-d49d61fc4803b680",
+    "start": 10845,
+    "end": 12060
+   },
+   {
+    "chunk": 6759,
+    "score": 3.0636496766230383,
+    "document": "sc-d49d61fc4803b680",
+    "start": 14440,
+    "end": 15656
+   },
+   {
+    "chunk": 3831,
+    "score": 2.932441065799993,
+    "document": "sc-71a194b827fe7b96",
+    "start": 27126,
+    "end": 28373
+   },
+   {
+    "chunk": 6766,
+    "score": 2.7610203129658375,
+    "document": "sc-d49d61fc4803b680",
+    "start": 19304,
+    "end": 20480
+   },
+   {
+    "chunk": 3830,
+    "score": 2.760623200246853,
+    "document": "sc-71a194b827fe7b96",
+    "start": 26391,
+    "end": 27658
+   },
+   {
+    "chunk": 6757,
+    "score": 2.4953118543983006,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   },
+   {
+    "chunk": 7828,
+    "score": 2.490143520884711,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 13561,
+    "end": 14677
+   },
+   {
+    "chunk": 7838,
+    "score": 2.174557745898335,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 20389,
+    "end": 21527
+   },
+   {
+    "chunk": 6363,
+    "score": 2.1452941874198954,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q06",
+   "input_type": "question",
+   "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 5443,
+    "score": 36.52781399849872,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47975,
+    "end": 49179
+   },
+   {
+    "chunk": 5442,
+    "score": 31.343560632124273,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47220,
+    "end": 48457
+   },
+   {
+    "chunk": 5448,
+    "score": 22.957698600326776,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 51612,
+    "end": 52743
+   },
+   {
+    "chunk": 5408,
+    "score": 22.75792861075992,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 22396,
+    "end": 23611
+   },
+   {
+    "chunk": 5447,
+    "score": 21.710989186029053,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50902,
+    "end": 52052
+   },
+   {
+    "chunk": 5444,
+    "score": 21.632805389929654,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 48712,
+    "end": 49884
+   },
+   {
+    "chunk": 5382,
+    "score": 20.66015412817216,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3828,
+    "end": 5053
+   },
+   {
+    "chunk": 5452,
+    "score": 20.321341936483524,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 54415,
+    "end": 55598
+   },
+   {
+    "chunk": 5451,
+    "score": 19.9794758764774,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 53723,
+    "end": 54899
+   },
+   {
+    "chunk": 5395,
+    "score": 18.796647487746235,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 13292,
+    "end": 14448
+   },
+   {
+    "chunk": 5381,
+    "score": 18.158356606527928,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3051,
+    "end": 4291
+   },
+   {
+    "chunk": 6763,
+    "score": 17.966894367902935,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17259,
+    "end": 18422
+   },
+   {
+    "chunk": 5409,
+    "score": 17.70739252166817,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 23131,
+    "end": 24328
+   },
+   {
+    "chunk": 6764,
+    "score": 17.56948024809749,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 5602,
+    "score": 17.46191319562395,
+    "document": "sc-b054af6aaabcea54",
+    "start": 6086,
+    "end": 7313
+   },
+   {
+    "chunk": 7820,
+    "score": 16.250509385070398,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 7959,
+    "end": 9171
+   },
+   {
+    "chunk": 5434,
+    "score": 15.612191578531922,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 41210,
+    "end": 42517
+   },
+   {
+    "chunk": 5601,
+    "score": 15.520657770789134,
+    "document": "sc-b054af6aaabcea54",
+    "start": 5308,
+    "end": 6579
+   },
+   {
+    "chunk": 5440,
+    "score": 15.181964238838352,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 45777,
+    "end": 46968
+   },
+   {
+    "chunk": 5377,
+    "score": 15.132722110500833,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 0,
+    "end": 1294
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q06",
+   "input_type": "question",
+   "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 5443,
+    "score": 0.7617907524108887,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47975,
+    "end": 49179
+   },
+   {
+    "chunk": 5448,
+    "score": 0.7362368106842041,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 51612,
+    "end": 52743
+   },
+   {
+    "chunk": 5382,
+    "score": 0.7111914157867432,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3828,
+    "end": 5053
+   },
+   {
+    "chunk": 1969,
+    "score": 0.6931426525115967,
+    "document": "sc-2a0201a6338e4e2f",
+    "start": 9284,
+    "end": 10470
+   },
+   {
+    "chunk": 5451,
+    "score": 0.6895203590393066,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 53723,
+    "end": 54899
+   },
+   {
+    "chunk": 5383,
+    "score": 0.6743952035903931,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 4543,
+    "end": 5787
+   },
+   {
+    "chunk": 5381,
+    "score": 0.6709486246109009,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3051,
+    "end": 4291
+   },
+   {
+    "chunk": 6757,
+    "score": 0.670394778251648,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   },
+   {
+    "chunk": 5395,
+    "score": 0.6702842712402344,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 13292,
+    "end": 14448
+   },
+   {
+    "chunk": 1968,
+    "score": 0.662057638168335,
+    "document": "sc-2a0201a6338e4e2f",
+    "start": 8553,
+    "end": 9785
+   },
+   {
+    "chunk": 5319,
+    "score": 0.6594750285148621,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 24496,
+    "end": 25702
+   },
+   {
+    "chunk": 3153,
+    "score": 0.6589643955230713,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 5384,
+    "score": 0.6587477922439575,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 5311,
+    "end": 6505
+   },
+   {
+    "chunk": 6764,
+    "score": 0.6564018726348877,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 7838,
+    "score": 0.6562569737434387,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 20389,
+    "end": 21527
+   },
+   {
+    "chunk": 5356,
+    "score": 0.6552175283432007,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 51266,
+    "end": 52424
+   },
+   {
+    "chunk": 5408,
+    "score": 0.6516640186309814,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 22396,
+    "end": 23611
+   },
+   {
+    "chunk": 5446,
+    "score": 0.6488432288169861,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50132,
+    "end": 51385
+   },
+   {
+    "chunk": 6353,
+    "score": 0.6477988958358765,
+    "document": "sc-cda23a965265eca6",
+    "start": 14891,
+    "end": 16147
+   },
+   {
+    "chunk": 3831,
+    "score": 0.6405115127563477,
+    "document": "sc-71a194b827fe7b96",
+    "start": 27126,
+    "end": 28373
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q06",
+   "input_type": "question",
+   "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 5443,
+    "score": 0.08,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47975,
+    "end": 49179
+   },
+   {
+    "chunk": 5448,
+    "score": 0.0754985754985755,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 51612,
+    "end": 52743
+   },
+   {
+    "chunk": 5382,
+    "score": 0.06929510155316607,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3828,
+    "end": 5053
+   },
+   {
+    "chunk": 5451,
+    "score": 0.06478578892371996,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 53723,
+    "end": 54899
+   },
+   {
+    "chunk": 5381,
+    "score": 0.0608294930875576,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3051,
+    "end": 4291
+   },
+   {
+    "chunk": 5408,
+    "score": 0.06010452961672474,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 22396,
+    "end": 23611
+   },
+   {
+    "chunk": 5395,
+    "score": 0.059714795008912656,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 13292,
+    "end": 14448
+   },
+   {
+    "chunk": 1969,
+    "score": 0.05793650793650794,
+    "document": "sc-2a0201a6338e4e2f",
+    "start": 9284,
+    "end": 10470
+   },
+   {
+    "chunk": 5442,
+    "score": 0.05570291777188329,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47220,
+    "end": 48457
+   },
+   {
+    "chunk": 5383,
+    "score": 0.05460992907801418,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 4543,
+    "end": 5787
+   },
+   {
+    "chunk": 6764,
+    "score": 0.05263157894736842,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 5447,
+    "score": 0.04653095139177399,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50902,
+    "end": 52052
+   },
+   {
+    "chunk": 5452,
+    "score": 0.041351010101010104,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 54415,
+    "end": 55598
+   },
+   {
+    "chunk": 3153,
+    "score": 0.04027777777777777,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 5444,
+    "score": 0.03835845896147404,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 48712,
+    "end": 49884
+   },
+   {
+    "chunk": 5440,
+    "score": 0.037340320995741895,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 45777,
+    "end": 46968
+   },
+   {
+    "chunk": 5315,
+    "score": 0.03704974271012007,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 21641,
+    "end": 22818
+   },
+   {
+    "chunk": 6757,
+    "score": 0.037030346820809246,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   },
+   {
+    "chunk": 6763,
+    "score": 0.03695208970438328,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17259,
+    "end": 18422
+   },
+   {
+    "chunk": 5446,
+    "score": 0.0367965367965368,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50132,
+    "end": 51385
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q06",
+   "input_type": "question",
+   "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 5443,
+    "score": 3.687397837586515,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47975,
+    "end": 49179
+   },
+   {
+    "chunk": 5442,
+    "score": 3.665954228378368,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47220,
+    "end": 48457
+   },
+   {
+    "chunk": 5447,
+    "score": 3.173461629688551,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50902,
+    "end": 52052
+   },
+   {
+    "chunk": 5408,
+    "score": 3.172076608858937,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 22396,
+    "end": 23611
+   },
+   {
+    "chunk": 5448,
+    "score": 2.667591594235782,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 51612,
+    "end": 52743
+   },
+   {
+    "chunk": 5444,
+    "score": 2.6598814459536864,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 48712,
+    "end": 49884
+   },
+   {
+    "chunk": 5452,
+    "score": 2.6569442466081257,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 54415,
+    "end": 55598
+   },
+   {
+    "chunk": 5451,
+    "score": 2.620413604150987,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 53723,
+    "end": 54899
+   },
+   {
+    "chunk": 5382,
+    "score": 2.6182403680653987,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3828,
+    "end": 5053
+   },
+   {
+    "chunk": 5381,
+    "score": 2.609605222555109,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3051,
+    "end": 4291
+   },
+   {
+    "chunk": 5395,
+    "score": 2.5705560141279395,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 13292,
+    "end": 14448
+   },
+   {
+    "chunk": 5383,
+    "score": 2.0769079066500464,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 4543,
+    "end": 5787
+   },
+   {
+    "chunk": 6764,
+    "score": 2.0530367133676304,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 3153,
+    "score": 2.0353744760978274,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 6763,
+    "score": 2.0353744760978274,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17259,
+    "end": 18422
+   },
+   {
+    "chunk": 5440,
+    "score": 2.020640849110368,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 45777,
+    "end": 46968
+   },
+   {
+    "chunk": 1969,
+    "score": 1.5225968387915134,
+    "document": "sc-2a0201a6338e4e2f",
+    "start": 9284,
+    "end": 10470
+   },
+   {
+    "chunk": 5315,
+    "score": 1.519790888402526,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 21641,
+    "end": 22818
+   },
+   {
+    "chunk": 5446,
+    "score": 1.511792483427732,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50132,
+    "end": 51385
+   },
+   {
+    "chunk": 6757,
+    "score": 1.020690015288206,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q06",
+   "input_type": "question",
+   "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 5443,
+    "score": 4.704484541730003,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47975,
+    "end": 49179
+   },
+   {
+    "chunk": 5442,
+    "score": 4.364951071310761,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 47220,
+    "end": 48457
+   },
+   {
+    "chunk": 5408,
+    "score": 4.037432958611897,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 22396,
+    "end": 23611
+   },
+   {
+    "chunk": 5447,
+    "score": 3.916168357630258,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50902,
+    "end": 52052
+   },
+   {
+    "chunk": 5448,
+    "score": 3.8118175917208887,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 51612,
+    "end": 52743
+   },
+   {
+    "chunk": 5382,
+    "score": 3.7201386303380697,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3828,
+    "end": 5053
+   },
+   {
+    "chunk": 5451,
+    "score": 3.6736204627126874,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 53723,
+    "end": 54899
+   },
+   {
+    "chunk": 5381,
+    "score": 3.623946751499189,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 3051,
+    "end": 4291
+   },
+   {
+    "chunk": 5395,
+    "score": 3.5966997264056557,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 13292,
+    "end": 14448
+   },
+   {
+    "chunk": 5452,
+    "score": 3.476933691094551,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 54415,
+    "end": 55598
+   },
+   {
+    "chunk": 5444,
+    "score": 3.367529398456891,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 48712,
+    "end": 49884
+   },
+   {
+    "chunk": 5383,
+    "score": 3.198281803219812,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 4543,
+    "end": 5787
+   },
+   {
+    "chunk": 6764,
+    "score": 3.142011924039421,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 3153,
+    "score": 3.1340391918000305,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7833,
+    "end": 8921
+   },
+   {
+    "chunk": 5440,
+    "score": 3.0015082604396603,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 45777,
+    "end": 46968
+   },
+   {
+    "chunk": 6763,
+    "score": 2.962488348183643,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17259,
+    "end": 18422
+   },
+   {
+    "chunk": 1969,
+    "score": 2.7899177252937815,
+    "document": "sc-2a0201a6338e4e2f",
+    "start": 9284,
+    "end": 10470
+   },
+   {
+    "chunk": 5446,
+    "score": 2.683023965638811,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 50132,
+    "end": 51385
+   },
+   {
+    "chunk": 5315,
+    "score": 2.630566122808194,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 21641,
+    "end": 22818
+   },
+   {
+    "chunk": 6757,
+    "score": 2.327597005997494,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q07",
+   "input_type": "question",
+   "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 4689,
+    "score": 25.534576081833197,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 732,
+    "end": 1903
+   },
+   {
+    "chunk": 4716,
+    "score": 24.419542438663427,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 19545,
+    "end": 20663
+   },
+   {
+    "chunk": 4688,
+    "score": 24.360793255379072,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 0,
+    "end": 1182
+   },
+   {
+    "chunk": 4727,
+    "score": 22.8584051302103,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 27003,
+    "end": 28132
+   },
+   {
+    "chunk": 4712,
+    "score": 22.47751466417646,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 16645,
+    "end": 17796
+   },
+   {
+    "chunk": 4717,
+    "score": 20.313145044101127,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 20201,
+    "end": 21356
+   },
+   {
+    "chunk": 4714,
+    "score": 16.584979768515364,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18047,
+    "end": 19300
+   },
+   {
+    "chunk": 144,
+    "score": 15.328249528897043,
+    "document": "sc-03d72be4fab2889e",
+    "start": 67213,
+    "end": 68319
+   },
+   {
+    "chunk": 133,
+    "score": 15.327472299247404,
+    "document": "sc-03d72be4fab2889e",
+    "start": 59307,
+    "end": 60517
+   },
+   {
+    "chunk": 132,
+    "score": 14.287939491305021,
+    "document": "sc-03d72be4fab2889e",
+    "start": 58574,
+    "end": 59779
+   },
+   {
+    "chunk": 4715,
+    "score": 13.89122888684781,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18838,
+    "end": 19979
+   },
+   {
+    "chunk": 4690,
+    "score": 12.721299777514634,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 1416,
+    "end": 2606
+   },
+   {
+    "chunk": 7462,
+    "score": 11.858238268966591,
+    "document": "sc-e81b93f8b137786f",
+    "start": 2825,
+    "end": 4003
+   },
+   {
+    "chunk": 7463,
+    "score": 11.782088326461631,
+    "document": "sc-e81b93f8b137786f",
+    "start": 3504,
+    "end": 4655
+   },
+   {
+    "chunk": 71,
+    "score": 11.490918708701123,
+    "document": "sc-03d72be4fab2889e",
+    "start": 15145,
+    "end": 16325
+   },
+   {
+    "chunk": 118,
+    "score": 10.931845198860946,
+    "document": "sc-03d72be4fab2889e",
+    "start": 48478,
+    "end": 49690
+   },
+   {
+    "chunk": 138,
+    "score": 10.60753612433229,
+    "document": "sc-03d72be4fab2889e",
+    "start": 62866,
+    "end": 64092
+   },
+   {
+    "chunk": 142,
+    "score": 10.150276505342333,
+    "document": "sc-03d72be4fab2889e",
+    "start": 65801,
+    "end": 66986
+   },
+   {
+    "chunk": 143,
+    "score": 10.094825659446196,
+    "document": "sc-03d72be4fab2889e",
+    "start": 66508,
+    "end": 67652
+   },
+   {
+    "chunk": 7553,
+    "score": 9.946055802577133,
+    "document": "sc-eca0bff456758075",
+    "start": 40736,
+    "end": 41886
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q07",
+   "input_type": "question",
+   "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 4712,
+    "score": 0.574663519859314,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 16645,
+    "end": 17796
+   },
+   {
+    "chunk": 4713,
+    "score": 0.5542986392974854,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 17336,
+    "end": 18601
+   },
+   {
+    "chunk": 4727,
+    "score": 0.4735695719718933,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 27003,
+    "end": 28132
+   },
+   {
+    "chunk": 7519,
+    "score": 0.46797436475753784,
+    "document": "sc-eca0bff456758075",
+    "start": 16867,
+    "end": 18046
+   },
+   {
+    "chunk": 7520,
+    "score": 0.4617041349411011,
+    "document": "sc-eca0bff456758075",
+    "start": 17584,
+    "end": 18724
+   },
+   {
+    "chunk": 4711,
+    "score": 0.4443121552467346,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 15927,
+    "end": 17105
+   },
+   {
+    "chunk": 119,
+    "score": 0.4428250193595886,
+    "document": "sc-03d72be4fab2889e",
+    "start": 49171,
+    "end": 50445
+   },
+   {
+    "chunk": 7518,
+    "score": 0.43894821405410767,
+    "document": "sc-eca0bff456758075",
+    "start": 16129,
+    "end": 17370
+   },
+   {
+    "chunk": 4689,
+    "score": 0.4383384585380554,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 732,
+    "end": 1903
+   },
+   {
+    "chunk": 7570,
+    "score": 0.43685483932495117,
+    "document": "sc-eca0bff456758075",
+    "start": 52483,
+    "end": 53697
+   },
+   {
+    "chunk": 8215,
+    "score": 0.4312383532524109,
+    "document": "sc-fd3ffa5f4f8b0112",
+    "start": 18160,
+    "end": 19323
+   },
+   {
+    "chunk": 4714,
+    "score": 0.4310484528541565,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18047,
+    "end": 19300
+   },
+   {
+    "chunk": 118,
+    "score": 0.41955384612083435,
+    "document": "sc-03d72be4fab2889e",
+    "start": 48478,
+    "end": 49690
+   },
+   {
+    "chunk": 7498,
+    "score": 0.4116310477256775,
+    "document": "sc-eca0bff456758075",
+    "start": 2076,
+    "end": 3256
+   },
+   {
+    "chunk": 4716,
+    "score": 0.41073712706565857,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 19545,
+    "end": 20663
+   },
+   {
+    "chunk": 7588,
+    "score": 0.40941739082336426,
+    "document": "sc-eca0bff456758075",
+    "start": 64451,
+    "end": 65596
+   },
+   {
+    "chunk": 7873,
+    "score": 0.40938952565193176,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 44755,
+    "end": 46014
+   },
+   {
+    "chunk": 3037,
+    "score": 0.4075883626937866,
+    "document": "sc-46177ea269acd6e5",
+    "start": 36106,
+    "end": 37335
+   },
+   {
+    "chunk": 7565,
+    "score": 0.4067227840423584,
+    "document": "sc-eca0bff456758075",
+    "start": 48997,
+    "end": 50185
+   },
+   {
+    "chunk": 7566,
+    "score": 0.4033261239528656,
+    "document": "sc-eca0bff456758075",
+    "start": 49707,
+    "end": 50861
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q07",
+   "input_type": "question",
+   "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 4712,
+    "score": 0.07448275862068965,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 16645,
+    "end": 17796
+   },
+   {
+    "chunk": 4727,
+    "score": 0.07275132275132275,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 27003,
+    "end": 28132
+   },
+   {
+    "chunk": 4689,
+    "score": 0.07030303030303031,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 732,
+    "end": 1903
+   },
+   {
+    "chunk": 4716,
+    "score": 0.0641025641025641,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 19545,
+    "end": 20663
+   },
+   {
+    "chunk": 4714,
+    "score": 0.06003584229390681,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18047,
+    "end": 19300
+   },
+   {
+    "chunk": 4713,
+    "score": 0.05600539811066127,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 17336,
+    "end": 18601
+   },
+   {
+    "chunk": 4688,
+    "score": 0.05458089668615984,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 0,
+    "end": 1182
+   },
+   {
+    "chunk": 119,
+    "score": 0.052258064516129035,
+    "document": "sc-03d72be4fab2889e",
+    "start": 49171,
+    "end": 50445
+   },
+   {
+    "chunk": 118,
+    "score": 0.05202702702702703,
+    "document": "sc-03d72be4fab2889e",
+    "start": 48478,
+    "end": 49690
+   },
+   {
+    "chunk": 4711,
+    "score": 0.04632034632034632,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 15927,
+    "end": 17105
+   },
+   {
+    "chunk": 144,
+    "score": 0.03814655172413793,
+    "document": "sc-03d72be4fab2889e",
+    "start": 67213,
+    "end": 68319
+   },
+   {
+    "chunk": 4717,
+    "score": 0.038006230529595016,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 20201,
+    "end": 21356
+   },
+   {
+    "chunk": 7519,
+    "score": 0.036298739250229604,
+    "document": "sc-eca0bff456758075",
+    "start": 16867,
+    "end": 18046
+   },
+   {
+    "chunk": 4710,
+    "score": 0.03492537313432836,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 15208,
+    "end": 16389
+   },
+   {
+    "chunk": 7520,
+    "score": 0.03470972185264608,
+    "document": "sc-eca0bff456758075",
+    "start": 17584,
+    "end": 18724
+   },
+   {
+    "chunk": 133,
+    "score": 0.03386174916424027,
+    "document": "sc-03d72be4fab2889e",
+    "start": 59307,
+    "end": 60517
+   },
+   {
+    "chunk": 6111,
+    "score": 0.03256302521008403,
+    "document": "sc-c99fe723734e332b",
+    "start": 22201,
+    "end": 23323
+   },
+   {
+    "chunk": 7518,
+    "score": 0.03183072009291522,
+    "document": "sc-eca0bff456758075",
+    "start": 16129,
+    "end": 17370
+   },
+   {
+    "chunk": 6112,
+    "score": 0.031130268199233715,
+    "document": "sc-c99fe723734e332b",
+    "start": 22902,
+    "end": 23997
+   },
+   {
+    "chunk": 4715,
+    "score": 0.030735930735930735,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18838,
+    "end": 19979
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q07",
+   "input_type": "question",
+   "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 4689,
+    "score": 3.3489643070644624,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 732,
+    "end": 1903
+   },
+   {
+    "chunk": 4717,
+    "score": 3.336144758081331,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 20201,
+    "end": 21356
+   },
+   {
+    "chunk": 4716,
+    "score": 3.3349006668298036,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 19545,
+    "end": 20663
+   },
+   {
+    "chunk": 4688,
+    "score": 3.31941570125228,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 0,
+    "end": 1182
+   },
+   {
+    "chunk": 4727,
+    "score": 3.27122930894571,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 27003,
+    "end": 28132
+   },
+   {
+    "chunk": 4712,
+    "score": 2.6850640876297933,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 16645,
+    "end": 17796
+   },
+   {
+    "chunk": 133,
+    "score": 2.64669213633774,
+    "document": "sc-03d72be4fab2889e",
+    "start": 59307,
+    "end": 60517
+   },
+   {
+    "chunk": 4714,
+    "score": 2.6316261220070896,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18047,
+    "end": 19300
+   },
+   {
+    "chunk": 144,
+    "score": 1.9849938652401926,
+    "document": "sc-03d72be4fab2889e",
+    "start": 67213,
+    "end": 68319
+   },
+   {
+    "chunk": 4715,
+    "score": 1.9806381321197877,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18838,
+    "end": 19979
+   },
+   {
+    "chunk": 4710,
+    "score": 1.3471424556175837,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 15208,
+    "end": 16389
+   },
+   {
+    "chunk": 6111,
+    "score": 1.3038507619150224,
+    "document": "sc-c99fe723734e332b",
+    "start": 22201,
+    "end": 23323
+   },
+   {
+    "chunk": 6112,
+    "score": 1.2977665632706472,
+    "document": "sc-c99fe723734e332b",
+    "start": 22902,
+    "end": 23997
+   },
+   {
+    "chunk": 118,
+    "score": 1.2971831469622825,
+    "document": "sc-03d72be4fab2889e",
+    "start": 48478,
+    "end": 49690
+   },
+   {
+    "chunk": 4711,
+    "score": 1.296615498662252,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 15927,
+    "end": 17105
+   },
+   {
+    "chunk": 7519,
+    "score": 0.6450115188616304,
+    "document": "sc-eca0bff456758075",
+    "start": 16867,
+    "end": 18046
+   },
+   {
+    "chunk": 4713,
+    "score": 0.6448157555753201,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 17336,
+    "end": 18601
+   },
+   {
+    "chunk": 119,
+    "score": 0.6440748020615433,
+    "document": "sc-03d72be4fab2889e",
+    "start": 49171,
+    "end": 50445
+   },
+   {
+    "chunk": 7518,
+    "score": 0.6433949581159132,
+    "document": "sc-eca0bff456758075",
+    "start": 16129,
+    "end": 17370
+   },
+   {
+    "chunk": 7520,
+    "score": 0.0,
+    "document": "sc-eca0bff456758075",
+    "start": 17584,
+    "end": 18724
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q07",
+   "input_type": "question",
+   "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 4727,
+    "score": 3.7321548805286695,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 27003,
+    "end": 28132
+   },
+   {
+    "chunk": 4689,
+    "score": 3.7114209708408925,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 732,
+    "end": 1903
+   },
+   {
+    "chunk": 4716,
+    "score": 3.6391438754023846,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 19545,
+    "end": 20663
+   },
+   {
+    "chunk": 4688,
+    "score": 3.5747017459871895,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 0,
+    "end": 1182
+   },
+   {
+    "chunk": 4712,
+    "score": 3.470880708200701,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 16645,
+    "end": 17796
+   },
+   {
+    "chunk": 4717,
+    "score": 3.4260556086786123,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 20201,
+    "end": 21356
+   },
+   {
+    "chunk": 4714,
+    "score": 3.112635680446885,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18047,
+    "end": 19300
+   },
+   {
+    "chunk": 133,
+    "score": 2.8418699410607955,
+    "document": "sc-03d72be4fab2889e",
+    "start": 59307,
+    "end": 60517
+   },
+   {
+    "chunk": 144,
+    "score": 2.3635102711810676,
+    "document": "sc-03d72be4fab2889e",
+    "start": 67213,
+    "end": 68319
+   },
+   {
+    "chunk": 4715,
+    "score": 2.24639408866914,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 18838,
+    "end": 19979
+   },
+   {
+    "chunk": 4711,
+    "score": 2.051597830169411,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 15927,
+    "end": 17105
+   },
+   {
+    "chunk": 118,
+    "score": 1.9969701607683392,
+    "document": "sc-03d72be4fab2889e",
+    "start": 48478,
+    "end": 49690
+   },
+   {
+    "chunk": 4710,
+    "score": 1.98094313587409,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 15208,
+    "end": 16389
+   },
+   {
+    "chunk": 6111,
+    "score": 1.9053521193378082,
+    "document": "sc-c99fe723734e332b",
+    "start": 22201,
+    "end": 23323
+   },
+   {
+    "chunk": 6112,
+    "score": 1.892775225250129,
+    "document": "sc-c99fe723734e332b",
+    "start": 22902,
+    "end": 23997
+   },
+   {
+    "chunk": 4713,
+    "score": 1.7618425990365794,
+    "document": "sc-8fcec41b4f558d04",
+    "start": 17336,
+    "end": 18601
+   },
+   {
+    "chunk": 7519,
+    "score": 1.5699928994907295,
+    "document": "sc-eca0bff456758075",
+    "start": 16867,
+    "end": 18046
+   },
+   {
+    "chunk": 119,
+    "score": 1.5133309703430449,
+    "document": "sc-03d72be4fab2889e",
+    "start": 49171,
+    "end": 50445
+   },
+   {
+    "chunk": 7518,
+    "score": 1.5041819702431192,
+    "document": "sc-eca0bff456758075",
+    "start": 16129,
+    "end": 17370
+   },
+   {
+    "chunk": 7520,
+    "score": 1.02691585247031,
+    "document": "sc-eca0bff456758075",
+    "start": 17584,
+    "end": 18724
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q08",
+   "input_type": "question",
+   "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6353,
+    "score": 26.17801138123199,
+    "document": "sc-cda23a965265eca6",
+    "start": 14891,
+    "end": 16147
+   },
+   {
+    "chunk": 3600,
+    "score": 19.03399974062118,
+    "document": "sc-6bad088d09bc41c0",
+    "start": 47874,
+    "end": 49092
+   },
+   {
+    "chunk": 6356,
+    "score": 17.170505854741236,
+    "document": "sc-cda23a965265eca6",
+    "start": 17113,
+    "end": 18303
+   },
+   {
+    "chunk": 6374,
+    "score": 16.551024949057155,
+    "document": "sc-cda23a965265eca6",
+    "start": 29749,
+    "end": 30919
+   },
+   {
+    "chunk": 6355,
+    "score": 16.49197231225134,
+    "document": "sc-cda23a965265eca6",
+    "start": 16368,
+    "end": 17577
+   },
+   {
+    "chunk": 6359,
+    "score": 15.674671553085137,
+    "document": "sc-cda23a965265eca6",
+    "start": 19244,
+    "end": 20407
+   },
+   {
+    "chunk": 6376,
+    "score": 15.304418988829346,
+    "document": "sc-cda23a965265eca6",
+    "start": 31119,
+    "end": 32305
+   },
+   {
+    "chunk": 7823,
+    "score": 15.273637115605396,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 10079,
+    "end": 11193
+   },
+   {
+    "chunk": 6358,
+    "score": 15.001177167121302,
+    "document": "sc-cda23a965265eca6",
+    "start": 18522,
+    "end": 19747
+   },
+   {
+    "chunk": 6392,
+    "score": 14.612441317465397,
+    "document": "sc-cda23a965265eca6",
+    "start": 41913,
+    "end": 43106
+   },
+   {
+    "chunk": 5244,
+    "score": 13.719933526427512,
+    "document": "sc-a6aa042ca337af37",
+    "start": 15078,
+    "end": 16302
+   },
+   {
+    "chunk": 6375,
+    "score": 13.703901332586977,
+    "document": "sc-cda23a965265eca6",
+    "start": 30456,
+    "end": 31594
+   },
+   {
+    "chunk": 1799,
+    "score": 13.568596475403291,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 52733,
+    "end": 53917
+   },
+   {
+    "chunk": 6377,
+    "score": 13.22125909211356,
+    "document": "sc-cda23a965265eca6",
+    "start": 31823,
+    "end": 32986
+   },
+   {
+    "chunk": 1855,
+    "score": 13.155595383038126,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 91496,
+    "end": 92652
+   },
+   {
+    "chunk": 1728,
+    "score": 12.934707416481412,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2762,
+    "end": 3937
+   },
+   {
+    "chunk": 6393,
+    "score": 12.798304252252255,
+    "document": "sc-cda23a965265eca6",
+    "start": 42627,
+    "end": 43787
+   },
+   {
+    "chunk": 6357,
+    "score": 12.69481323048004,
+    "document": "sc-cda23a965265eca6",
+    "start": 17815,
+    "end": 19000
+   },
+   {
+    "chunk": 1807,
+    "score": 12.537862550593424,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 58316,
+    "end": 59454
+   },
+   {
+    "chunk": 1808,
+    "score": 12.537862550593424,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 59004,
+    "end": 60124
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q08",
+   "input_type": "question",
+   "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6355,
+    "score": 0.7207670211791992,
+    "document": "sc-cda23a965265eca6",
+    "start": 16368,
+    "end": 17577
+   },
+   {
+    "chunk": 6353,
+    "score": 0.7060966491699219,
+    "document": "sc-cda23a965265eca6",
+    "start": 14891,
+    "end": 16147
+   },
+   {
+    "chunk": 6363,
+    "score": 0.639026939868927,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   },
+   {
+    "chunk": 6354,
+    "score": 0.6292570233345032,
+    "document": "sc-cda23a965265eca6",
+    "start": 15640,
+    "end": 16878
+   },
+   {
+    "chunk": 6351,
+    "score": 0.6214248538017273,
+    "document": "sc-cda23a965265eca6",
+    "start": 13462,
+    "end": 14658
+   },
+   {
+    "chunk": 6352,
+    "score": 0.6132398843765259,
+    "document": "sc-cda23a965265eca6",
+    "start": 14204,
+    "end": 15382
+   },
+   {
+    "chunk": 6350,
+    "score": 0.5879987478256226,
+    "document": "sc-cda23a965265eca6",
+    "start": 12703,
+    "end": 13976
+   },
+   {
+    "chunk": 1728,
+    "score": 0.5623341798782349,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2762,
+    "end": 3937
+   },
+   {
+    "chunk": 6362,
+    "score": 0.5590834617614746,
+    "document": "sc-cda23a965265eca6",
+    "start": 21334,
+    "end": 22523
+   },
+   {
+    "chunk": 6356,
+    "score": 0.550416886806488,
+    "document": "sc-cda23a965265eca6",
+    "start": 17113,
+    "end": 18303
+   },
+   {
+    "chunk": 6374,
+    "score": 0.5493670105934143,
+    "document": "sc-cda23a965265eca6",
+    "start": 29749,
+    "end": 30919
+   },
+   {
+    "chunk": 6375,
+    "score": 0.5406244993209839,
+    "document": "sc-cda23a965265eca6",
+    "start": 30456,
+    "end": 31594
+   },
+   {
+    "chunk": 6757,
+    "score": 0.5368202924728394,
+    "document": "sc-d49d61fc4803b680",
+    "start": 13037,
+    "end": 14211
+   },
+   {
+    "chunk": 1727,
+    "score": 0.5339444875717163,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2074,
+    "end": 3253
+   },
+   {
+    "chunk": 6376,
+    "score": 0.5292348861694336,
+    "document": "sc-cda23a965265eca6",
+    "start": 31119,
+    "end": 32305
+   },
+   {
+    "chunk": 4626,
+    "score": 0.5229705572128296,
+    "document": "sc-8dc1834aef48911f",
+    "start": 27838,
+    "end": 29004
+   },
+   {
+    "chunk": 3830,
+    "score": 0.5208520889282227,
+    "document": "sc-71a194b827fe7b96",
+    "start": 26391,
+    "end": 27658
+   },
+   {
+    "chunk": 1735,
+    "score": 0.5185845494270325,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 7831,
+    "end": 9077
+   },
+   {
+    "chunk": 7838,
+    "score": 0.5158217549324036,
+    "document": "sc-f779aac6b4d00d4a",
+    "start": 20389,
+    "end": 21527
+   },
+   {
+    "chunk": 6349,
+    "score": 0.5102856755256653,
+    "document": "sc-cda23a965265eca6",
+    "start": 11928,
+    "end": 13204
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q08",
+   "input_type": "question",
+   "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6353,
+    "score": 0.07846153846153847,
+    "document": "sc-cda23a965265eca6",
+    "start": 14891,
+    "end": 16147
+   },
+   {
+    "chunk": 6355,
+    "score": 0.07448275862068965,
+    "document": "sc-cda23a965265eca6",
+    "start": 16368,
+    "end": 17577
+   },
+   {
+    "chunk": 6356,
+    "score": 0.0664488017429194,
+    "document": "sc-cda23a965265eca6",
+    "start": 17113,
+    "end": 18303
+   },
+   {
+    "chunk": 6374,
+    "score": 0.06428571428571428,
+    "document": "sc-cda23a965265eca6",
+    "start": 29749,
+    "end": 30919
+   },
+   {
+    "chunk": 6363,
+    "score": 0.05831363278171789,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   },
+   {
+    "chunk": 6376,
+    "score": 0.05789909015715467,
+    "document": "sc-cda23a965265eca6",
+    "start": 31119,
+    "end": 32305
+   },
+   {
+    "chunk": 1728,
+    "score": 0.05625,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2762,
+    "end": 3937
+   },
+   {
+    "chunk": 6375,
+    "score": 0.05555555555555555,
+    "document": "sc-cda23a965265eca6",
+    "start": 30456,
+    "end": 31594
+   },
+   {
+    "chunk": 6351,
+    "score": 0.05531609195402298,
+    "document": "sc-cda23a965265eca6",
+    "start": 13462,
+    "end": 14658
+   },
+   {
+    "chunk": 6352,
+    "score": 0.05220125786163522,
+    "document": "sc-cda23a965265eca6",
+    "start": 14204,
+    "end": 15382
+   },
+   {
+    "chunk": 6354,
+    "score": 0.050865800865800864,
+    "document": "sc-cda23a965265eca6",
+    "start": 15640,
+    "end": 16878
+   },
+   {
+    "chunk": 6362,
+    "score": 0.05030303030303031,
+    "document": "sc-cda23a965265eca6",
+    "start": 21334,
+    "end": 22523
+   },
+   {
+    "chunk": 6350,
+    "score": 0.04718343765045739,
+    "document": "sc-cda23a965265eca6",
+    "start": 12703,
+    "end": 13976
+   },
+   {
+    "chunk": 6392,
+    "score": 0.04695562435500516,
+    "document": "sc-cda23a965265eca6",
+    "start": 41913,
+    "end": 43106
+   },
+   {
+    "chunk": 1727,
+    "score": 0.046723952738990326,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2074,
+    "end": 3253
+   },
+   {
+    "chunk": 6393,
+    "score": 0.04612937433722163,
+    "document": "sc-cda23a965265eca6",
+    "start": 42627,
+    "end": 43787
+   },
+   {
+    "chunk": 6359,
+    "score": 0.04353741496598639,
+    "document": "sc-cda23a965265eca6",
+    "start": 19244,
+    "end": 20407
+   },
+   {
+    "chunk": 6358,
+    "score": 0.04264870931537598,
+    "document": "sc-cda23a965265eca6",
+    "start": 18522,
+    "end": 19747
+   },
+   {
+    "chunk": 1735,
+    "score": 0.041050903119868636,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 7831,
+    "end": 9077
+   },
+   {
+    "chunk": 3600,
+    "score": 0.03924770198355104,
+    "document": "sc-6bad088d09bc41c0",
+    "start": 47874,
+    "end": 49092
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q08",
+   "input_type": "question",
+   "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6353,
+    "score": 2.836963045078174,
+    "document": "sc-cda23a965265eca6",
+    "start": 14891,
+    "end": 16147
+   },
+   {
+    "chunk": 3600,
+    "score": 2.830878846433799,
+    "document": "sc-6bad088d09bc41c0",
+    "start": 47874,
+    "end": 49092
+   },
+   {
+    "chunk": 6392,
+    "score": 2.3282909907657405,
+    "document": "sc-cda23a965265eca6",
+    "start": 41913,
+    "end": 43106
+   },
+   {
+    "chunk": 6374,
+    "score": 2.32721504826863,
+    "document": "sc-cda23a965265eca6",
+    "start": 29749,
+    "end": 30919
+   },
+   {
+    "chunk": 6359,
+    "score": 2.3222338330042294,
+    "document": "sc-cda23a965265eca6",
+    "start": 19244,
+    "end": 20407
+   },
+   {
+    "chunk": 6358,
+    "score": 2.3162110909118176,
+    "document": "sc-cda23a965265eca6",
+    "start": 18522,
+    "end": 19747
+   },
+   {
+    "chunk": 6355,
+    "score": 2.2704500792400393,
+    "document": "sc-cda23a965265eca6",
+    "start": 16368,
+    "end": 17577
+   },
+   {
+    "chunk": 6356,
+    "score": 2.2632217070423217,
+    "document": "sc-cda23a965265eca6",
+    "start": 17113,
+    "end": 18303
+   },
+   {
+    "chunk": 1727,
+    "score": 1.7703897316353305,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2074,
+    "end": 3253
+   },
+   {
+    "chunk": 6393,
+    "score": 1.7681432582897152,
+    "document": "sc-cda23a965265eca6",
+    "start": 42627,
+    "end": 43787
+   },
+   {
+    "chunk": 6351,
+    "score": 1.7650213210667645,
+    "document": "sc-cda23a965265eca6",
+    "start": 13462,
+    "end": 14658
+   },
+   {
+    "chunk": 6363,
+    "score": 1.760388309206221,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   },
+   {
+    "chunk": 6362,
+    "score": 1.7579011133652975,
+    "document": "sc-cda23a965265eca6",
+    "start": 21334,
+    "end": 22523
+   },
+   {
+    "chunk": 6376,
+    "score": 1.7563492732252344,
+    "document": "sc-cda23a965265eca6",
+    "start": 31119,
+    "end": 32305
+   },
+   {
+    "chunk": 6350,
+    "score": 1.754875025092174,
+    "document": "sc-cda23a965265eca6",
+    "start": 12703,
+    "end": 13976
+   },
+   {
+    "chunk": 1728,
+    "score": 1.7240809421666545,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2762,
+    "end": 3937
+   },
+   {
+    "chunk": 1735,
+    "score": 1.7192896357342091,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 7831,
+    "end": 9077
+   },
+   {
+    "chunk": 6352,
+    "score": 1.7160715941004772,
+    "document": "sc-cda23a965265eca6",
+    "start": 14204,
+    "end": 15382
+   },
+   {
+    "chunk": 6375,
+    "score": 1.7095775281008738,
+    "document": "sc-cda23a965265eca6",
+    "start": 30456,
+    "end": 31594
+   },
+   {
+    "chunk": 6354,
+    "score": 1.1433746749409754,
+    "document": "sc-cda23a965265eca6",
+    "start": 15640,
+    "end": 16878
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q08",
+   "input_type": "question",
+   "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": "2005-12-31"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6353,
+    "score": 3.8970784719596034,
+    "document": "sc-cda23a965265eca6",
+    "start": 14891,
+    "end": 16147
+   },
+   {
+    "chunk": 6355,
+    "score": 3.4650713908820414,
+    "document": "sc-cda23a965265eca6",
+    "start": 16368,
+    "end": 17577
+   },
+   {
+    "chunk": 6374,
+    "score": 3.1252397259332825,
+    "document": "sc-cda23a965265eca6",
+    "start": 29749,
+    "end": 30919
+   },
+   {
+    "chunk": 6356,
+    "score": 3.0805855636064337,
+    "document": "sc-cda23a965265eca6",
+    "start": 17113,
+    "end": 18303
+   },
+   {
+    "chunk": 6392,
+    "score": 2.959468549298892,
+    "document": "sc-cda23a965265eca6",
+    "start": 41913,
+    "end": 43106
+   },
+   {
+    "chunk": 6358,
+    "score": 2.87787618811819,
+    "document": "sc-cda23a965265eca6",
+    "start": 18522,
+    "end": 19747
+   },
+   {
+    "chunk": 6363,
+    "score": 2.8597804744629385,
+    "document": "sc-cda23a965265eca6",
+    "start": 22052,
+    "end": 23242
+   },
+   {
+    "chunk": 6359,
+    "score": 2.855613362151669,
+    "document": "sc-cda23a965265eca6",
+    "start": 19244,
+    "end": 20407
+   },
+   {
+    "chunk": 6351,
+    "score": 2.824216555812203,
+    "document": "sc-cda23a965265eca6",
+    "start": 13462,
+    "end": 14658
+   },
+   {
+    "chunk": 3600,
+    "score": 2.78149245401246,
+    "document": "sc-6bad088d09bc41c0",
+    "start": 47874,
+    "end": 49092
+   },
+   {
+    "chunk": 6352,
+    "score": 2.7706675746983924,
+    "document": "sc-cda23a965265eca6",
+    "start": 14204,
+    "end": 15382
+   },
+   {
+    "chunk": 6350,
+    "score": 2.742016477574079,
+    "document": "sc-cda23a965265eca6",
+    "start": 12703,
+    "end": 13976
+   },
+   {
+    "chunk": 6362,
+    "score": 2.680045985946739,
+    "document": "sc-cda23a965265eca6",
+    "start": 21334,
+    "end": 22523
+   },
+   {
+    "chunk": 1728,
+    "score": 2.6636438225758514,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2762,
+    "end": 3937
+   },
+   {
+    "chunk": 1727,
+    "score": 2.6337996167215705,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 2074,
+    "end": 3253
+   },
+   {
+    "chunk": 6376,
+    "score": 2.6124559307467745,
+    "document": "sc-cda23a965265eca6",
+    "start": 31119,
+    "end": 32305
+   },
+   {
+    "chunk": 6375,
+    "score": 2.6041304273814907,
+    "document": "sc-cda23a965265eca6",
+    "start": 30456,
+    "end": 31594
+   },
+   {
+    "chunk": 6393,
+    "score": 2.578768883660552,
+    "document": "sc-cda23a965265eca6",
+    "start": 42627,
+    "end": 43787
+   },
+   {
+    "chunk": 1735,
+    "score": 2.562627579881634,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 7831,
+    "end": 9077
+   },
+   {
+    "chunk": 6354,
+    "score": 2.3368689828713562,
+    "document": "sc-cda23a965265eca6",
+    "start": 15640,
+    "end": 16878
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q09",
+   "input_type": "question",
+   "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+   "corpus_scope": "public_corpus",
+   "court": null,
+   "decision_date_to": null,
+   "document_type": "statutory_extract"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 8278,
+    "score": 30.44125628432478,
+    "document": "statute-contract-extract",
+    "start": 11685,
+    "end": 12834
+   },
+   {
+    "chunk": 8277,
+    "score": 25.461384340020892,
+    "document": "statute-contract-extract",
+    "start": 11034,
+    "end": 12116
+   },
+   {
+    "chunk": 8283,
+    "score": 24.731541211821188,
+    "document": "statute-contract-extract",
+    "start": 15091,
+    "end": 16283
+   },
+   {
+    "chunk": 8282,
+    "score": 23.34184158810389,
+    "document": "statute-contract-extract",
+    "start": 14425,
+    "end": 15558
+   },
+   {
+    "chunk": 8279,
+    "score": 22.943978483780526,
+    "document": "statute-contract-extract",
+    "start": 12336,
+    "end": 13509
+   },
+   {
+    "chunk": 8280,
+    "score": 21.609774068207916,
+    "document": "statute-contract-extract",
+    "start": 13069,
+    "end": 14222
+   },
+   {
+    "chunk": 8281,
+    "score": 21.114441293931225,
+    "document": "statute-contract-extract",
+    "start": 13743,
+    "end": 14857
+   },
+   {
+    "chunk": 8273,
+    "score": 19.66749033233584,
+    "document": "statute-contract-extract",
+    "start": 8574,
+    "end": 9572
+   },
+   {
+    "chunk": 8262,
+    "score": 19.61698021906629,
+    "document": "statute-contract-extract",
+    "start": 1370,
+    "end": 2486
+   },
+   {
+    "chunk": 8272,
+    "score": 19.365197679499737,
+    "document": "statute-contract-extract",
+    "start": 7947,
+    "end": 8959
+   },
+   {
+    "chunk": 8264,
+    "score": 19.247509139662316,
+    "document": "statute-contract-extract",
+    "start": 2763,
+    "end": 3939
+   },
+   {
+    "chunk": 8274,
+    "score": 19.09643584763908,
+    "document": "statute-contract-extract",
+    "start": 9177,
+    "end": 10207
+   },
+   {
+    "chunk": 8263,
+    "score": 18.01350951916209,
+    "document": "statute-contract-extract",
+    "start": 2038,
+    "end": 3300
+   },
+   {
+    "chunk": 8268,
+    "score": 17.675743981159282,
+    "document": "statute-contract-extract",
+    "start": 5409,
+    "end": 6452
+   },
+   {
+    "chunk": 8267,
+    "score": 17.643511813104933,
+    "document": "statute-contract-extract",
+    "start": 4780,
+    "end": 5845
+   },
+   {
+    "chunk": 8269,
+    "score": 14.82243930223187,
+    "document": "statute-contract-extract",
+    "start": 6047,
+    "end": 7120
+   },
+   {
+    "chunk": 8260,
+    "score": 14.218360956186006,
+    "document": "statute-contract-extract",
+    "start": 0,
+    "end": 1134
+   },
+   {
+    "chunk": 8266,
+    "score": 14.02521171346718,
+    "document": "statute-contract-extract",
+    "start": 4158,
+    "end": 5183
+   },
+   {
+    "chunk": 8271,
+    "score": 13.906559988331768,
+    "document": "statute-contract-extract",
+    "start": 7334,
+    "end": 8362
+   },
+   {
+    "chunk": 8284,
+    "score": 13.11016062701585,
+    "document": "statute-contract-extract",
+    "start": 15799,
+    "end": 17073
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q09",
+   "input_type": "question",
+   "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+   "corpus_scope": "public_corpus",
+   "court": null,
+   "decision_date_to": null,
+   "document_type": "statutory_extract"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 8262,
+    "score": 0.6009379625320435,
+    "document": "statute-contract-extract",
+    "start": 1370,
+    "end": 2486
+   },
+   {
+    "chunk": 8283,
+    "score": 0.5802702307701111,
+    "document": "statute-contract-extract",
+    "start": 15091,
+    "end": 16283
+   },
+   {
+    "chunk": 8278,
+    "score": 0.5744819641113281,
+    "document": "statute-contract-extract",
+    "start": 11685,
+    "end": 12834
+   },
+   {
+    "chunk": 8280,
+    "score": 0.5730995535850525,
+    "document": "statute-contract-extract",
+    "start": 13069,
+    "end": 14222
+   },
+   {
+    "chunk": 8263,
+    "score": 0.5608761310577393,
+    "document": "statute-contract-extract",
+    "start": 2038,
+    "end": 3300
+   },
+   {
+    "chunk": 8284,
+    "score": 0.5408939123153687,
+    "document": "statute-contract-extract",
+    "start": 15799,
+    "end": 17073
+   },
+   {
+    "chunk": 8282,
+    "score": 0.5177994966506958,
+    "document": "statute-contract-extract",
+    "start": 14425,
+    "end": 15558
+   },
+   {
+    "chunk": 8279,
+    "score": 0.4984668791294098,
+    "document": "statute-contract-extract",
+    "start": 12336,
+    "end": 13509
+   },
+   {
+    "chunk": 8277,
+    "score": 0.49731701612472534,
+    "document": "statute-contract-extract",
+    "start": 11034,
+    "end": 12116
+   },
+   {
+    "chunk": 8274,
+    "score": 0.48932790756225586,
+    "document": "statute-contract-extract",
+    "start": 9177,
+    "end": 10207
+   },
+   {
+    "chunk": 8273,
+    "score": 0.479747474193573,
+    "document": "statute-contract-extract",
+    "start": 8574,
+    "end": 9572
+   },
+   {
+    "chunk": 8264,
+    "score": 0.4778958559036255,
+    "document": "statute-contract-extract",
+    "start": 2763,
+    "end": 3939
+   },
+   {
+    "chunk": 8289,
+    "score": 0.47001636028289795,
+    "document": "statute-limitation-extract",
+    "start": 2067,
+    "end": 3204
+   },
+   {
+    "chunk": 8261,
+    "score": 0.4445157051086426,
+    "document": "statute-contract-extract",
+    "start": 688,
+    "end": 1801
+   },
+   {
+    "chunk": 8281,
+    "score": 0.4434041976928711,
+    "document": "statute-contract-extract",
+    "start": 13743,
+    "end": 14857
+   },
+   {
+    "chunk": 8267,
+    "score": 0.4400484561920166,
+    "document": "statute-contract-extract",
+    "start": 4780,
+    "end": 5845
+   },
+   {
+    "chunk": 8288,
+    "score": 0.4345261752605438,
+    "document": "statute-limitation-extract",
+    "start": 1376,
+    "end": 2554
+   },
+   {
+    "chunk": 8260,
+    "score": 0.42899686098098755,
+    "document": "statute-contract-extract",
+    "start": 0,
+    "end": 1134
+   },
+   {
+    "chunk": 8265,
+    "score": 0.4177819490432739,
+    "document": "statute-contract-extract",
+    "start": 3524,
+    "end": 4577
+   },
+   {
+    "chunk": 8266,
+    "score": 0.41633135080337524,
+    "document": "statute-contract-extract",
+    "start": 4158,
+    "end": 5183
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q09",
+   "input_type": "question",
+   "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+   "corpus_scope": "public_corpus",
+   "court": null,
+   "decision_date_to": null,
+   "document_type": "statutory_extract"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 8278,
+    "score": 0.07703703703703704,
+    "document": "statute-contract-extract",
+    "start": 11685,
+    "end": 12834
+   },
+   {
+    "chunk": 8283,
+    "score": 0.0754985754985755,
+    "document": "statute-contract-extract",
+    "start": 15091,
+    "end": 16283
+   },
+   {
+    "chunk": 8262,
+    "score": 0.07030303030303031,
+    "document": "statute-contract-extract",
+    "start": 1370,
+    "end": 2486
+   },
+   {
+    "chunk": 8280,
+    "score": 0.06904761904761905,
+    "document": "statute-contract-extract",
+    "start": 13069,
+    "end": 14222
+   },
+   {
+    "chunk": 8277,
+    "score": 0.06876456876456877,
+    "document": "statute-contract-extract",
+    "start": 11034,
+    "end": 12116
+   },
+   {
+    "chunk": 8282,
+    "score": 0.06797235023041474,
+    "document": "statute-contract-extract",
+    "start": 14425,
+    "end": 15558
+   },
+   {
+    "chunk": 8279,
+    "score": 0.06573275862068965,
+    "document": "statute-contract-extract",
+    "start": 12336,
+    "end": 13509
+   },
+   {
+    "chunk": 8263,
+    "score": 0.06150978564771668,
+    "document": "statute-contract-extract",
+    "start": 2038,
+    "end": 3300
+   },
+   {
+    "chunk": 8273,
+    "score": 0.05982142857142857,
+    "document": "statute-contract-extract",
+    "start": 8574,
+    "end": 9572
+   },
+   {
+    "chunk": 8281,
+    "score": 0.05789909015715467,
+    "document": "statute-contract-extract",
+    "start": 13743,
+    "end": 14857
+   },
+   {
+    "chunk": 8274,
+    "score": 0.05718954248366013,
+    "document": "statute-contract-extract",
+    "start": 9177,
+    "end": 10207
+   },
+   {
+    "chunk": 8264,
+    "score": 0.05634920634920634,
+    "document": "statute-contract-extract",
+    "start": 2763,
+    "end": 3939
+   },
+   {
+    "chunk": 8284,
+    "score": 0.05606060606060606,
+    "document": "statute-contract-extract",
+    "start": 15799,
+    "end": 17073
+   },
+   {
+    "chunk": 8272,
+    "score": 0.05115089514066496,
+    "document": "statute-contract-extract",
+    "start": 7947,
+    "end": 8959
+   },
+   {
+    "chunk": 8267,
+    "score": 0.05064102564102564,
+    "document": "statute-contract-extract",
+    "start": 4780,
+    "end": 5845
+   },
+   {
+    "chunk": 8260,
+    "score": 0.04819976771196283,
+    "document": "statute-contract-extract",
+    "start": 0,
+    "end": 1134
+   },
+   {
+    "chunk": 8268,
+    "score": 0.04714912280701754,
+    "document": "statute-contract-extract",
+    "start": 5409,
+    "end": 6452
+   },
+   {
+    "chunk": 8266,
+    "score": 0.046536796536796536,
+    "document": "statute-contract-extract",
+    "start": 4158,
+    "end": 5183
+   },
+   {
+    "chunk": 8289,
+    "score": 0.04625779625779626,
+    "document": "statute-limitation-extract",
+    "start": 2067,
+    "end": 3204
+   },
+   {
+    "chunk": 8261,
+    "score": 0.04592363261093911,
+    "document": "statute-contract-extract",
+    "start": 688,
+    "end": 1801
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q09",
+   "input_type": "question",
+   "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+   "corpus_scope": "public_corpus",
+   "court": null,
+   "decision_date_to": null,
+   "document_type": "statutory_extract"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 8283,
+    "score": 2.334156544748982,
+    "document": "statute-contract-extract",
+    "start": 15091,
+    "end": 16283
+   },
+   {
+    "chunk": 8280,
+    "score": 2.0514846064410444,
+    "document": "statute-contract-extract",
+    "start": 13069,
+    "end": 14222
+   },
+   {
+    "chunk": 8281,
+    "score": 2.030402858138285,
+    "document": "statute-contract-extract",
+    "start": 13743,
+    "end": 14857
+   },
+   {
+    "chunk": 8277,
+    "score": 2.022149218992989,
+    "document": "statute-contract-extract",
+    "start": 11034,
+    "end": 12116
+   },
+   {
+    "chunk": 8279,
+    "score": 2.0160890685645994,
+    "document": "statute-contract-extract",
+    "start": 12336,
+    "end": 13509
+   },
+   {
+    "chunk": 8278,
+    "score": 2.010533930671909,
+    "document": "statute-contract-extract",
+    "start": 11685,
+    "end": 12834
+   },
+   {
+    "chunk": 8264,
+    "score": 1.9963374671683674,
+    "document": "statute-contract-extract",
+    "start": 2763,
+    "end": 3939
+   },
+   {
+    "chunk": 8282,
+    "score": 1.6869113165948362,
+    "document": "statute-contract-extract",
+    "start": 14425,
+    "end": 15558
+   },
+   {
+    "chunk": 8284,
+    "score": 1.6624603719489612,
+    "document": "statute-contract-extract",
+    "start": 15799,
+    "end": 17073
+   },
+   {
+    "chunk": 8272,
+    "score": 1.3731170234048307,
+    "document": "statute-contract-extract",
+    "start": 7947,
+    "end": 8959
+   },
+   {
+    "chunk": 8274,
+    "score": 1.364692748358773,
+    "document": "statute-contract-extract",
+    "start": 9177,
+    "end": 10207
+   },
+   {
+    "chunk": 8273,
+    "score": 1.3609163492001954,
+    "document": "statute-contract-extract",
+    "start": 8574,
+    "end": 9572
+   },
+   {
+    "chunk": 8268,
+    "score": 1.3609163492001954,
+    "document": "statute-contract-extract",
+    "start": 5409,
+    "end": 6452
+   },
+   {
+    "chunk": 8263,
+    "score": 1.349529053275869,
+    "document": "statute-contract-extract",
+    "start": 2038,
+    "end": 3300
+   },
+   {
+    "chunk": 8267,
+    "score": 1.349529053275869,
+    "document": "statute-contract-extract",
+    "start": 4780,
+    "end": 5845
+   },
+   {
+    "chunk": 8262,
+    "score": 1.3391891211645433,
+    "document": "statute-contract-extract",
+    "start": 1370,
+    "end": 2486
+   },
+   {
+    "chunk": 8260,
+    "score": 1.3380538245644822,
+    "document": "statute-contract-extract",
+    "start": 0,
+    "end": 1134
+   },
+   {
+    "chunk": 8266,
+    "score": 1.0155708501369123,
+    "document": "statute-contract-extract",
+    "start": 4158,
+    "end": 5183
+   },
+   {
+    "chunk": 8289,
+    "score": 0.9981687335841837,
+    "document": "statute-limitation-extract",
+    "start": 2067,
+    "end": 3204
+   },
+   {
+    "chunk": 8261,
+    "score": 0.6684744012702113,
+    "document": "statute-contract-extract",
+    "start": 688,
+    "end": 1801
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q09",
+   "input_type": "question",
+   "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+   "corpus_scope": "public_corpus",
+   "court": null,
+   "decision_date_to": null,
+   "document_type": "statutory_extract"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 8283,
+    "score": 3.201895295721916,
+    "document": "statute-contract-extract",
+    "start": 15091,
+    "end": 16283
+   },
+   {
+    "chunk": 8280,
+    "score": 2.950942275905618,
+    "document": "statute-contract-extract",
+    "start": 13069,
+    "end": 14222
+   },
+   {
+    "chunk": 8278,
+    "score": 2.9235911171146993,
+    "document": "statute-contract-extract",
+    "start": 11685,
+    "end": 12834
+   },
+   {
+    "chunk": 8277,
+    "score": 2.7609532668102075,
+    "document": "statute-contract-extract",
+    "start": 11034,
+    "end": 12116
+   },
+   {
+    "chunk": 8279,
+    "score": 2.758819640345121,
+    "document": "statute-contract-extract",
+    "start": 12336,
+    "end": 13509
+   },
+   {
+    "chunk": 8264,
+    "score": 2.697776232223213,
+    "document": "statute-contract-extract",
+    "start": 2763,
+    "end": 3939
+   },
+   {
+    "chunk": 8281,
+    "score": 2.646156398848337,
+    "document": "statute-contract-extract",
+    "start": 13743,
+    "end": 14857
+   },
+   {
+    "chunk": 8284,
+    "score": 2.5645276788679343,
+    "document": "statute-contract-extract",
+    "start": 15799,
+    "end": 17073
+   },
+   {
+    "chunk": 8282,
+    "score": 2.5320887718744434,
+    "document": "statute-contract-extract",
+    "start": 14425,
+    "end": 15558
+   },
+   {
+    "chunk": 8262,
+    "score": 2.432918803633218,
+    "document": "statute-contract-extract",
+    "start": 1370,
+    "end": 2486
+   },
+   {
+    "chunk": 8263,
+    "score": 2.3518179363813188,
+    "document": "statute-contract-extract",
+    "start": 2038,
+    "end": 3300
+   },
+   {
+    "chunk": 8274,
+    "score": 2.2044195317661974,
+    "document": "statute-contract-extract",
+    "start": 9177,
+    "end": 10207
+   },
+   {
+    "chunk": 8273,
+    "score": 2.180187572555474,
+    "document": "statute-contract-extract",
+    "start": 8574,
+    "end": 9572
+   },
+   {
+    "chunk": 8267,
+    "score": 2.0830747189254737,
+    "document": "statute-contract-extract",
+    "start": 4780,
+    "end": 5845
+   },
+   {
+    "chunk": 8260,
+    "score": 2.049610992342516,
+    "document": "statute-contract-extract",
+    "start": 0,
+    "end": 1134
+   },
+   {
+    "chunk": 8272,
+    "score": 2.0276506480475183,
+    "document": "statute-contract-extract",
+    "start": 7947,
+    "end": 8959
+   },
+   {
+    "chunk": 8268,
+    "score": 1.987430674178013,
+    "document": "statute-contract-extract",
+    "start": 5409,
+    "end": 6452
+   },
+   {
+    "chunk": 8289,
+    "score": 1.8628272780307973,
+    "document": "statute-limitation-extract",
+    "start": 2067,
+    "end": 3204
+   },
+   {
+    "chunk": 8266,
+    "score": 1.7568927352951502,
+    "document": "statute-contract-extract",
+    "start": 4158,
+    "end": 5183
+   },
+   {
+    "chunk": 8261,
+    "score": 1.5359789915407112,
+    "document": "statute-contract-extract",
+    "start": 688,
+    "end": 1801
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q09",
+   "input_type": "question",
+   "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+   "corpus_scope": "public_corpus",
+   "court": null,
+   "decision_date_to": null,
+   "document_type": "statutory_extract"
+  },
+  "method": "Graph",
+  "path": [
+   {
+    "source": "statute-contract-extract",
+    "node": "Contract Act §74",
+    "quote": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has ",
+    "start": 11960,
+    "chunk": 8278
+   }
+  ],
+  "results": [
+   {
+    "chunk": 8278,
+    "score": 0.07703703703703704,
+    "document": "statute-contract-extract",
+    "start": 11685,
+    "end": 12834
+   },
+   {
+    "chunk": 8283,
+    "score": 0.0754985754985755,
+    "document": "statute-contract-extract",
+    "start": 15091,
+    "end": 16283
+   },
+   {
+    "chunk": 8262,
+    "score": 0.07030303030303031,
+    "document": "statute-contract-extract",
+    "start": 1370,
+    "end": 2486
+   },
+   {
+    "chunk": 8280,
+    "score": 0.06904761904761905,
+    "document": "statute-contract-extract",
+    "start": 13069,
+    "end": 14222
+   },
+   {
+    "chunk": 8277,
+    "score": 0.06876456876456877,
+    "document": "statute-contract-extract",
+    "start": 11034,
+    "end": 12116
+   },
+   {
+    "chunk": 8282,
+    "score": 0.06797235023041474,
+    "document": "statute-contract-extract",
+    "start": 14425,
+    "end": 15558
+   },
+   {
+    "chunk": 8279,
+    "score": 0.06573275862068965,
+    "document": "statute-contract-extract",
+    "start": 12336,
+    "end": 13509
+   },
+   {
+    "chunk": 8263,
+    "score": 0.06150978564771668,
+    "document": "statute-contract-extract",
+    "start": 2038,
+    "end": 3300
+   },
+   {
+    "chunk": 8273,
+    "score": 0.05982142857142857,
+    "document": "statute-contract-extract",
+    "start": 8574,
+    "end": 9572
+   },
+   {
+    "chunk": 8281,
+    "score": 0.05789909015715467,
+    "document": "statute-contract-extract",
+    "start": 13743,
+    "end": 14857
+   },
+   {
+    "chunk": 8274,
+    "score": 0.05718954248366013,
+    "document": "statute-contract-extract",
+    "start": 9177,
+    "end": 10207
+   },
+   {
+    "chunk": 8264,
+    "score": 0.05634920634920634,
+    "document": "statute-contract-extract",
+    "start": 2763,
+    "end": 3939
+   },
+   {
+    "chunk": 8284,
+    "score": 0.05606060606060606,
+    "document": "statute-contract-extract",
+    "start": 15799,
+    "end": 17073
+   },
+   {
+    "chunk": 8272,
+    "score": 0.05115089514066496,
+    "document": "statute-contract-extract",
+    "start": 7947,
+    "end": 8959
+   },
+   {
+    "chunk": 8267,
+    "score": 0.05064102564102564,
+    "document": "statute-contract-extract",
+    "start": 4780,
+    "end": 5845
+   },
+   {
+    "chunk": 8260,
+    "score": 0.04819976771196283,
+    "document": "statute-contract-extract",
+    "start": 0,
+    "end": 1134
+   },
+   {
+    "chunk": 8268,
+    "score": 0.04714912280701754,
+    "document": "statute-contract-extract",
+    "start": 5409,
+    "end": 6452
+   },
+   {
+    "chunk": 8266,
+    "score": 0.046536796536796536,
+    "document": "statute-contract-extract",
+    "start": 4158,
+    "end": 5183
+   },
+   {
+    "chunk": 8289,
+    "score": 0.04625779625779626,
+    "document": "statute-limitation-extract",
+    "start": 2067,
+    "end": 3204
+   },
+   {
+    "chunk": 8261,
+    "score": 0.04592363261093911,
+    "document": "statute-contract-extract",
+    "start": 688,
+    "end": 1801
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q10",
+   "input_type": "petition",
+   "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null,
+   "matter_id": "matter-a",
+   "input_document_id": "matter-a-petition"
+  },
+  "method": "Sparse",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6747,
+    "score": 20.792532219450877,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 5369,
+    "score": 20.001631730224283,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 60725,
+    "end": 61970
+   },
+   {
+    "chunk": 6746,
+    "score": 18.244674306444033,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5160,
+    "end": 6434
+   },
+   {
+    "chunk": 5327,
+    "score": 17.16368123568372,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 30278,
+    "end": 31472
+   },
+   {
+    "chunk": 1799,
+    "score": 17.09350134147232,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 52733,
+    "end": 53917
+   },
+   {
+    "chunk": 3151,
+    "score": 17.028419073020217,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 3798,
+    "score": 16.86541819441661,
+    "document": "sc-71a194b827fe7b96",
+    "start": 3527,
+    "end": 4774
+   },
+   {
+    "chunk": 5364,
+    "score": 16.75435969860615,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 57057,
+    "end": 58260
+   },
+   {
+    "chunk": 3145,
+    "score": 16.634871935649727,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 6745,
+    "score": 16.586415253773662,
+    "document": "sc-d49d61fc4803b680",
+    "start": 4405,
+    "end": 5663
+   },
+   {
+    "chunk": 3150,
+    "score": 16.348245766981936,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 5802,
+    "end": 6987
+   },
+   {
+    "chunk": 4567,
+    "score": 16.026334515585077,
+    "document": "sc-8b9e5a05744ade23",
+    "start": 20071,
+    "end": 21203
+   },
+   {
+    "chunk": 5325,
+    "score": 15.896075706412294,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 28830,
+    "end": 30045
+   },
+   {
+    "chunk": 5417,
+    "score": 15.561531109352227,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 28738,
+    "end": 29961
+   },
+   {
+    "chunk": 6764,
+    "score": 15.538935573961554,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 5365,
+    "score": 15.432870733854234,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 57780,
+    "end": 58974
+   },
+   {
+    "chunk": 6760,
+    "score": 15.24179603182179,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15185,
+    "end": 16336
+   },
+   {
+    "chunk": 1853,
+    "score": 14.94501214847961,
+    "document": "sc-2438a5933b0f5db1",
+    "start": 90099,
+    "end": 91278
+   },
+   {
+    "chunk": 5328,
+    "score": 14.935771104266973,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 31002,
+    "end": 32228
+   },
+   {
+    "chunk": 7713,
+    "score": 14.77642666689484,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q10",
+   "input_type": "petition",
+   "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null,
+   "matter_id": "matter-a",
+   "input_document_id": "matter-a-petition"
+  },
+  "method": "Dense",
+  "path": [],
+  "results": [
+   {
+    "chunk": 7708,
+    "score": 0.6433401107788086,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   },
+   {
+    "chunk": 7709,
+    "score": 0.609031617641449,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 7715,
+    "score": 0.6038758158683777,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 3152,
+    "score": 0.5989588499069214,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 5352,
+    "score": 0.5964606404304504,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 7712,
+    "score": 0.583687424659729,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 6739,
+    "score": 0.5826560258865356,
+    "document": "sc-d49d61fc4803b680",
+    "start": 0,
+    "end": 1245
+   },
+   {
+    "chunk": 6767,
+    "score": 0.5775867700576782,
+    "document": "sc-d49d61fc4803b680",
+    "start": 20024,
+    "end": 21199
+   },
+   {
+    "chunk": 5353,
+    "score": 0.5769870281219482,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 7711,
+    "score": 0.5754698514938354,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   },
+   {
+    "chunk": 5349,
+    "score": 0.5749706625938416,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 46197,
+    "end": 47387
+   },
+   {
+    "chunk": 6753,
+    "score": 0.5684041976928711,
+    "document": "sc-d49d61fc4803b680",
+    "start": 10146,
+    "end": 11317
+   },
+   {
+    "chunk": 6747,
+    "score": 0.5656617879867554,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 6745,
+    "score": 0.5654423236846924,
+    "document": "sc-d49d61fc4803b680",
+    "start": 4405,
+    "end": 5663
+   },
+   {
+    "chunk": 7713,
+    "score": 0.5631629228591919,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 5356,
+    "score": 0.5626716017723083,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 51266,
+    "end": 52424
+   },
+   {
+    "chunk": 3145,
+    "score": 0.5582911372184753,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 6761,
+    "score": 0.5529309511184692,
+    "document": "sc-d49d61fc4803b680",
+    "start": 15875,
+    "end": 17021
+   },
+   {
+    "chunk": 6769,
+    "score": 0.5501867532730103,
+    "document": "sc-d49d61fc4803b680",
+    "start": 21433,
+    "end": 22573
+   },
+   {
+    "chunk": 5343,
+    "score": 0.550044059753418,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 42008,
+    "end": 43146
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q10",
+   "input_type": "petition",
+   "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null,
+   "matter_id": "matter-a",
+   "input_document_id": "matter-a-petition"
+  },
+  "method": "Hybrid",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6747,
+    "score": 0.06702702702702704,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 7715,
+    "score": 0.05703703703703704,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 6745,
+    "score": 0.05572755417956656,
+    "document": "sc-d49d61fc4803b680",
+    "start": 4405,
+    "end": 5663
+   },
+   {
+    "chunk": 5369,
+    "score": 0.05512820512820513,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 60725,
+    "end": 61970
+   },
+   {
+    "chunk": 3145,
+    "score": 0.05469327420546933,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 3151,
+    "score": 0.05374149659863946,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 7709,
+    "score": 0.05274725274725275,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 5352,
+    "score": 0.05172413793103448,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 5327,
+    "score": 0.05063965884861407,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 30278,
+    "end": 31472
+   },
+   {
+    "chunk": 5353,
+    "score": 0.048484848484848485,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 7712,
+    "score": 0.048484848484848485,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 7713,
+    "score": 0.04836829836829837,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 7711,
+    "score": 0.04793028322440087,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   },
+   {
+    "chunk": 5364,
+    "score": 0.04595588235294118,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 57057,
+    "end": 58260
+   },
+   {
+    "chunk": 3152,
+    "score": 0.045815295815295816,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 5325,
+    "score": 0.044570886676149835,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 28830,
+    "end": 30045
+   },
+   {
+    "chunk": 6764,
+    "score": 0.04450895016932753,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 5417,
+    "score": 0.04449760765550239,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 28738,
+    "end": 29961
+   },
+   {
+    "chunk": 7708,
+    "score": 0.04378787878787879,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   },
+   {
+    "chunk": 5328,
+    "score": 0.043255813953488376,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 31002,
+    "end": 32228
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q10",
+   "input_type": "petition",
+   "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null,
+   "matter_id": "matter-a",
+   "input_document_id": "matter-a-petition"
+  },
+  "method": "lexical",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6747,
+    "score": 2.881795220044395,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 6745,
+    "score": 2.864106608817069,
+    "document": "sc-d49d61fc4803b680",
+    "start": 4405,
+    "end": 5663
+   },
+   {
+    "chunk": 5369,
+    "score": 2.846569674516661,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 60725,
+    "end": 61970
+   },
+   {
+    "chunk": 6764,
+    "score": 2.347058250059603,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 5325,
+    "score": 2.330531309389861,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 28830,
+    "end": 30045
+   },
+   {
+    "chunk": 5327,
+    "score": 2.2987745895555394,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 30278,
+    "end": 31472
+   },
+   {
+    "chunk": 3151,
+    "score": 2.2909119328458853,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 5328,
+    "score": 2.2880954588006364,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 31002,
+    "end": 32228
+   },
+   {
+    "chunk": 5364,
+    "score": 2.28057200073456,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 57057,
+    "end": 58260
+   },
+   {
+    "chunk": 3145,
+    "score": 2.2772557396133286,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 5417,
+    "score": 2.2751866194265777,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 28738,
+    "end": 29961
+   },
+   {
+    "chunk": 7715,
+    "score": 2.2713511771291857,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 7713,
+    "score": 2.2618033739633367,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 7709,
+    "score": 2.253876615260226,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 3152,
+    "score": 1.7204304229800294,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 7711,
+    "score": 1.7131293846067794,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   },
+   {
+    "chunk": 7712,
+    "score": 1.7071558077559383,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 5353,
+    "score": 1.704915716436873,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 5352,
+    "score": 1.7028375594300291,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 7708,
+    "score": 1.1319771263492504,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   }
+  ]
+ },
+ {
+  "query": {
+   "query_id": "Q10",
+   "input_type": "petition",
+   "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+   "corpus_scope": "public_corpus",
+   "court": "Supreme Court of India",
+   "decision_date_to": null,
+   "matter_id": "matter-a",
+   "input_document_id": "matter-a-petition"
+  },
+  "method": "semantic",
+  "path": [],
+  "results": [
+   {
+    "chunk": 6747,
+    "score": 3.616881934375775,
+    "document": "sc-d49d61fc4803b680",
+    "start": 5930,
+    "end": 7120
+   },
+   {
+    "chunk": 6745,
+    "score": 3.6027011293361024,
+    "document": "sc-d49d61fc4803b680",
+    "start": 4405,
+    "end": 5663
+   },
+   {
+    "chunk": 5369,
+    "score": 3.496631752085343,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 60725,
+    "end": 61970
+   },
+   {
+    "chunk": 7715,
+    "score": 3.2057811496096265,
+    "document": "sc-efbf193a24e75f12",
+    "start": 14020,
+    "end": 15234
+   },
+   {
+    "chunk": 7709,
+    "score": 3.203721630541067,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9735,
+    "end": 10916
+   },
+   {
+    "chunk": 3145,
+    "score": 3.1089630432486937,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 2315,
+    "end": 3407
+   },
+   {
+    "chunk": 6764,
+    "score": 3.1085725012203893,
+    "document": "sc-d49d61fc4803b680",
+    "start": 17946,
+    "end": 19064
+   },
+   {
+    "chunk": 7713,
+    "score": 3.1078371926257478,
+    "document": "sc-efbf193a24e75f12",
+    "start": 12584,
+    "end": 13765
+   },
+   {
+    "chunk": 3151,
+    "score": 3.08609817223058,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 6519,
+    "end": 7614
+   },
+   {
+    "chunk": 5328,
+    "score": 3.082844253024393,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 31002,
+    "end": 32228
+   },
+   {
+    "chunk": 5325,
+    "score": 3.074565060563617,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 28830,
+    "end": 30045
+   },
+   {
+    "chunk": 5417,
+    "score": 3.04099682449716,
+    "document": "sc-abaf0e20b5b849c1",
+    "start": 28738,
+    "end": 29961
+   },
+   {
+    "chunk": 5327,
+    "score": 3.034645536209487,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 30278,
+    "end": 31472
+   },
+   {
+    "chunk": 5364,
+    "score": 3.0168112973594994,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 57057,
+    "end": 58260
+   },
+   {
+    "chunk": 3152,
+    "score": 2.742278048536641,
+    "document": "sc-4c4284c9c3e39208",
+    "start": 7197,
+    "end": 8258
+   },
+   {
+    "chunk": 5352,
+    "score": 2.723103008337215,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 48330,
+    "end": 49547
+   },
+   {
+    "chunk": 7712,
+    "score": 2.6980357381218836,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11890,
+    "end": 13058
+   },
+   {
+    "chunk": 7711,
+    "score": 2.6843824466868025,
+    "document": "sc-efbf193a24e75f12",
+    "start": 11176,
+    "end": 12340
+   },
+   {
+    "chunk": 5353,
+    "score": 2.681398765476786,
+    "document": "sc-ab2a746e4d3deaf9",
+    "start": 49053,
+    "end": 50298
+   },
+   {
+    "chunk": 7708,
+    "score": 2.3593695962796124,
+    "document": "sc-efbf193a24e75f12",
+    "start": 9034,
+    "end": 10197
+   }
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "method": "Sparse",
+  "N": 10,
+  "Recall5": 0.5,
+  "MRR5": 0.4
+ },
+ {
+  "method": "Dense",
+  "N": 10,
+  "Recall5": 0.55,
+  "MRR5": 0.33666666666666667
+ },
+ {
+  "method": "Hybrid",
+  "N": 10,
+  "Recall5": 0.55,
+  "MRR5": 0.4083333333333333
+ },
+ {
+  "method": "lexical",
+  "N": 10,
+  "Recall5": 0.4,
+  "MRR5": 0.35
+ },
+ {
+  "method": "semantic",
+  "N": 10,
+  "Recall5": 0.65,
+  "MRR5": 0.42833333333333334
+ },
+ {
+  "method": "Graph",
+  "N": 3,
+  "Recall5": 0.6666666666666666,
+  "MRR5": 0.4
+ },
+ {
+  "method": "Graph off",
+  "N": 3,
+  "Recall5": 0.6666666666666666,
+  "MRR5": 0.4166666666666667
+ }
+]

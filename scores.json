@@ -1,0 +1,320 @@
+[
+ {
+  "case": "Q01",
+  "method": "Sparse",
+  "Recall5": 1.0,
+  "RR5": 0.5
+ },
+ {
+  "case": "Q01",
+  "method": "Dense",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q01",
+  "method": "Hybrid",
+  "Recall5": 1.0,
+  "RR5": 0.25
+ },
+ {
+  "case": "Q01",
+  "method": "lexical",
+  "Recall5": 1.0,
+  "RR5": 0.5
+ },
+ {
+  "case": "Q01",
+  "method": "semantic",
+  "Recall5": 1.0,
+  "RR5": 0.5
+ },
+ {
+  "case": "Q01",
+  "method": "Graph",
+  "Recall5": 1.0,
+  "RR5": 0.2
+ },
+ {
+  "case": "Q02",
+  "method": "Sparse",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q02",
+  "method": "Dense",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q02",
+  "method": "Hybrid",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q02",
+  "method": "lexical",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q02",
+  "method": "semantic",
+  "Recall5": 1.0,
+  "RR5": 0.2
+ },
+ {
+  "case": "Q02",
+  "method": "Graph",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q03",
+  "method": "Sparse",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q03",
+  "method": "Dense",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q03",
+  "method": "Hybrid",
+  "Recall5": 1.0,
+  "RR5": 0.3333333333333333
+ },
+ {
+  "case": "Q03",
+  "method": "lexical",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q03",
+  "method": "semantic",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q04",
+  "method": "Sparse",
+  "Recall5": 1.0,
+  "RR5": 0.5
+ },
+ {
+  "case": "Q04",
+  "method": "Dense",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q04",
+  "method": "Hybrid",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q04",
+  "method": "lexical",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q04",
+  "method": "semantic",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q05",
+  "method": "Sparse",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q05",
+  "method": "Dense",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q05",
+  "method": "Hybrid",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q05",
+  "method": "lexical",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q05",
+  "method": "semantic",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q06",
+  "method": "Sparse",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q06",
+  "method": "Dense",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q06",
+  "method": "Hybrid",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q06",
+  "method": "lexical",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q06",
+  "method": "semantic",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q07",
+  "method": "Sparse",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q07",
+  "method": "Dense",
+  "Recall5": 1.0,
+  "RR5": 0.5
+ },
+ {
+  "case": "Q07",
+  "method": "Hybrid",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q07",
+  "method": "lexical",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q07",
+  "method": "semantic",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q08",
+  "method": "Sparse",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q08",
+  "method": "Dense",
+  "Recall5": 1.0,
+  "RR5": 0.2
+ },
+ {
+  "case": "Q08",
+  "method": "Hybrid",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q08",
+  "method": "lexical",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q08",
+  "method": "semantic",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q09",
+  "method": "Sparse",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q09",
+  "method": "Dense",
+  "Recall5": 1.0,
+  "RR5": 0.3333333333333333
+ },
+ {
+  "case": "Q09",
+  "method": "Hybrid",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q09",
+  "method": "lexical",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q09",
+  "method": "semantic",
+  "Recall5": 1.0,
+  "RR5": 0.3333333333333333
+ },
+ {
+  "case": "Q09",
+  "method": "Graph",
+  "Recall5": 1.0,
+  "RR5": 1.0
+ },
+ {
+  "case": "Q10",
+  "method": "Sparse",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q10",
+  "method": "Dense",
+  "Recall5": 0.5,
+  "RR5": 0.3333333333333333
+ },
+ {
+  "case": "Q10",
+  "method": "Hybrid",
+  "Recall5": 0.5,
+  "RR5": 0.5
+ },
+ {
+  "case": "Q10",
+  "method": "lexical",
+  "Recall5": 0.0,
+  "RR5": 0
+ },
+ {
+  "case": "Q10",
+  "method": "semantic",
+  "Recall5": 0.5,
+  "RR5": 0.25
+ }
+]
