@@ -1,10 +1,10 @@
 [theme]
 base = "light"
 baseFontSize = 17
-primaryColor = "#156658"
-backgroundColor = "#f7f7f2"
-secondaryBackgroundColor = "#e6eee9"
-textColor = "#172f30"
+primaryColor = "#BB2233"
+backgroundColor = "#F5F2EE"
+secondaryBackgroundColor = "#F1ECE7"
+textColor = "#292329"
 
 [server]
 headless = true
