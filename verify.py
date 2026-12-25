@@ -1,8 +1,10 @@
 from streamlit.testing.v1 import AppTest
 import re
 from pathlib import Path
+from io import BytesIO
+from unittest.mock import patch
 from engine import rows
-from evidence import checks, payment
+from evidence import checks, payment, pdf
 from search import load, Library, allowed
 from rank import words
 from meeting import predict, resolve_actions
@@ -69,11 +71,24 @@ def labels():
 
 
 check()
+assert not a.sidebar.radio
+assert len(a.segmented_control) == 1
+assert a.segmented_control(key="client").proto.required
+assert a.segmented_control(key="client").value == "a"
+assert len(a.tabs) == 5
 assert "28 March 2026" in labels()
+assert next(m for m in a.metric if m.label == "Conflicting fields").value == "2"
+assert next(m for m in a.metric if m.label == "Incomplete fields").value == "1"
+assert any("response_v1.pdf · Supported" in m.value for m in a.markdown)
+assert any("response_v2.pdf · Unsupported" in m.value for m in a.markdown)
+a.radio(key="citation_date").set_value("30 March 2026").run()
+check()
+assert any("response_v1.pdf · Unsupported" in m.value for m in a.markdown)
+assert any("response_v2.pdf · Supported" in m.value for m in a.markdown)
 a.selectbox[1].select("response_v2.pdf").run()
 check()
-assert "30 March 2026" in labels() and "28 March 2026" in labels()[-2]
-a.button[-2].click().run()
+assert "30 March 2026" in labels()
+next(b for b in a.button if b.label.startswith("Trace original citation")).click().run()
 check()
 assert any("newer copy" in w.value for w in a.warning)
 a.radio(key="screen").set_value("Research").run()
@@ -84,12 +99,23 @@ for name in ["Q01", "Q09", "Petition · Q10"]:
     if not a.checkbox[0].value:
         a.checkbox[0].check().run()
     check()
+a.selectbox(key="research_start").select("Typed question").run()
+next(b for b in a.button if b.label == "No-dues certificate").click().run()
+check()
+assert a.text_input[0].value == "Can a disputed no-dues certificate prevent a claim for unpaid money?"
 a.radio(key="screen").set_value("Review").run()
 check()
 assert "30 March 2026" in labels()
-a.radio(key="client").set_value("b").run()
+next(b for b in a.button if b.label == "Research this petition").click().run()
+check()
+assert a.radio(key="screen").value == "Research"
+assert a.selectbox(key="research_start").value == "Petition · Q10"
+a.radio(key="screen").set_value("Review").run()
+a.segmented_control(key="client").set_value("b").run()
 check()
 assert "roles" not in a.session_state and "vectors" not in a.session_state
+assert "citation_date" not in a.session_state
+assert not any(b.label.startswith("Inspect response_v") for b in a.button)
 a.radio(key="screen").set_value("Review").run()
 check()
 a.text_input[0].set_value("INV-2026-017").run()
@@ -98,9 +124,32 @@ assert "INR 160,000" in labels()
 assert not any(re.search("A-CEDAR|Nisha|Meera|480,000 was paid", t.value) for t in a.text)
 a.radio(key="screen").set_value("Sources").run()
 check()
-a.button[0].click().run()
+next(b for b in a.button if b.label == "Try an unreadable file").click().run()
 check()
 assert a.error
+with pdf.open() as document:
+    document.new_page().insert_text((50, 50), "INR 27,000 was paid on 1 August 2024.")
+    upload = BytesIO(document.tobytes())
+upload.name = "removal-check.pdf"
+with patch("streamlit.delta_generator.DeltaGenerator.file_uploader", return_value=upload):
+    a.run()
+check()
+uploaded_name = next(n for n in a.session_state["uploads"] if n.endswith(upload.name))
+a.radio(key="screen").set_value("Review").run()
+a.selectbox[0].select(uploaded_name).run()
+a.selectbox[1].select(uploaded_name).run()
+check()
+a.radio(key="screen").set_value("Sources").run()
+a.selectbox(key="source_name").select(uploaded_name).run()
+next(b for b in a.button if b.label == "Remove uploaded source").click().run()
+check()
+assert uploaded_name not in a.session_state["uploads"]
+assert uploaded_name not in a.selectbox(key="source_name").options
+assert "account" not in a.session_state and "current" not in a.session_state
+assert a.session_state["upload_revision"] == 1
+a.radio(key="screen").set_value("Review").run()
+check()
+assert "INR 27,000" not in labels()
 a.radio(key="screen").set_value("Benchmarks").run()
 check()
 print("Evidence, models, orders and Streamlit scenarios passed")
