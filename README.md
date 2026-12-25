@@ -46,6 +46,8 @@ Vaidh organises the work around four questions. What does each document say? Whi
 
 The interface has four workspaces. **Sources** puts the visible page beside extracted text and clickable entities. **Review** compares selected accounts, checks citations and shows A's meeting. **Research** searches the public library from a typed question or the petition. **Benchmarks** exposes the saved results and training evidence.
 
+A Client A/B segmented control selects the private matter, while centred navigation keeps the four workspaces within reach. Review places payment comparison beside tabbed meeting notes, counts conflicting and incomplete fields, and offers a citation explorer for comparing one statement against both reply versions. The petition shortcut opens the document-derived research question directly. Warm neutral reading surfaces, red selection states and a restrained orange accent keep the emphasis on evidence.
+
 
 ```mermaid
 flowchart TB
@@ -380,7 +382,7 @@ Open http://127.0.0.1:8501. On macOS or Linux use .venv/bin/python. Allow a few 
 
 * **Review** starts on the petition and v1. Select either amount to inspect its sentence and page. Choose response_v2.pdf and open Trace original citation. Expand Check nine claims against their sources for C03 and C04. Check M05, M07, M09 and M12 under Pending work, and M11 for the decision on the proposed letter. Raw predictions remain visible.
 * Ask about INV-2026-017 in Review, switch to B and repeat. B has a private note and a reply. The search field here is a payment lookup with an optional invoice ID, not general private chat. Only the two selected accounts supply its evidence.
-* **Sources** opens the public pages and the selected client's PDFs. Upload data/raw_pdfs/statute_contract_source_hi_duplicate.pdf to register its alias. Use Try an unreadable file for a controlled failure. Choose the reading language before importing a new one-page PDF. Uploaded accounts can be compared in Review.
+* **Sources** opens the public pages and the selected client's PDFs. Choose the reading language, upload a PDF, then select its filename under **Open source** to inspect the original page, extracted text and clickable entities. New files use their first page. Uploaded accounts can also be selected in Review. **Remove uploaded source** removes the selected session upload; Reset workspace clears all session uploads. Upload data/raw_pdfs/statute_contract_source_hi_duplicate.pdf to check duplicate recognition. **Try an unreadable file** is a separate, deliberate failure simulation: its expected error does not mean a normally uploaded PDF failed.
 * **Research** accepts typed questions. Choose Petition for the automatically extracted issue. Compare Hybrid with the starred reranker. Choose Q01, Q02 or Q09 under Hybrid and enable Follow source links. Open a quotation or rank to inspect text offsets and mapped original statute pages. Presets load filters. Editing the question retains those filters.
 * **Benchmarks** has aggregate results, pairs and training evidence. Offline JSON files are reviewer artifacts and include synthetic private examples. Do not serve this directory as a website.
 
@@ -404,6 +406,6 @@ The bundled [quantized MiniLM model and vocabulary](https://huggingface.co/Xenov
 Codex was used.
 
 
-The [two-page technical report](Technical_Report.pdf) provides the submission summary. The archive contains the application, pinned dependencies, supplied source data, model assets, checkpoints, labelled pairs, logs and evaluation results. The original assignment PDF, dataset statistics and all supplied data-folder metadata, scenario checks and meeting documentation are retained for reference. PACK_README.md and DATA_FORMAT.md are excluded as requested. Our separate docs/ notes and personal preparation materials remain outside the archive. The demo video and handwritten scan are supplied separately.
+The [two-page technical report](Technical_Report.pdf) provides the submission summary. The archive contains the application, pinned dependencies, supplied source data, model assets, checkpoints, labelled pairs, logs and evaluation results. The original assignment PDF, dataset statistics and all supplied data-folder metadata, scenario checks and meeting documentation are retained for reference. The demo video and handwritten scan are supplied separately.
 
 Train/dev meeting predictions are included in predictions_train.json (3,893 spans) and predictions_dev.json (316 spans). To export them from the saved checkpoint without retraining, run `.venv/Scripts/python meeting.py --export`.
